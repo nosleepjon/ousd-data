@@ -17,7 +17,9 @@ import sys
 ACCOUNT_URL = "https://akwuwjo-aj81767.snowflakecomputing.com/api/v2/statements"
 WAREHOUSE = "OZARK_CLAUDE_WH"
 CHAINS = ["base", "ethereum", "solana", "tempo"]
-SCHEMA_VERSION = 1
+SCHEMA_VERSION = 2
+WINDOWS = {"7d": 7, "30d": 30, "90d": 90, "all": None}   # None = since launch
+DEFAULT_WINDOW = "30d"
 
 
 def run_sql(sql):
@@ -43,6 +45,10 @@ def run_sql(sql):
 
 def epoch_day_to_iso(v):
     return (dt.date(1970, 1, 1) + dt.timedelta(days=int(float(v)))).isoformat()
+
+
+def r2(x):
+    return round(x, 2)
 
 
 def main(out_path):
@@ -73,11 +79,12 @@ def main(out_path):
         where movement_kind = 'transfer' and to_date(block_timestamp) <= '{cutoff}'
         group by 1, 2""")
 
-    # 4. Active wallets: distinct addresses that sent or received, across all chains,
-    #    for the day and the trailing 7 and 30 days. Counted inside Snowflake.
-    active = run_sql(f"""
+    # 4. Active wallets: distinct addresses that sent or received a transfer,
+    #    counted across all chains, inside Snowflake. Per day: the day itself, the
+    #    trailing 7/30/90 days, and every wallet ever active up to that day.
+    wallet_cte = f"""
         with a as (
-          select distinct to_date(block_timestamp) as d, chain || ':' || addr as w from (
+          select distinct to_date(block_timestamp) as d, chain, chain || ':' || addr as w from (
             select block_timestamp, chain, from_address as addr
               from OZARK_CHAIN.OUSD.CURRENT_MOVEMENTS
               where movement_kind = 'transfer' and to_date(block_timestamp) <= '{cutoff}'
@@ -85,20 +92,34 @@ def main(out_path):
             select block_timestamp, chain, to_address
               from OZARK_CHAIN.OUSD.CURRENT_MOVEMENTS
               where movement_kind = 'transfer' and to_date(block_timestamp) <= '{cutoff}')
-          where addr is not null),
-        days as (select distinct d from a)
+          where addr is not null)"""
+    active = run_sql(wallet_cte + """,
+        days as (select distinct to_date(hour_start) as d from OZARK_CHAIN.OUSD.CURRENT_HOLDER_HOURS
+                 where to_date(hour_start) <= '""" + cutoff + """')
         select days.d as d,
           (select count(distinct w) from a where a.d = days.d) as a1,
           (select count(distinct w) from a where a.d between dateadd(day, -6, days.d) and days.d) as a7,
-          (select count(distinct w) from a where a.d between dateadd(day, -29, days.d) and days.d) as a30
+          (select count(distinct w) from a where a.d between dateadd(day, -29, days.d) and days.d) as a30,
+          (select count(distinct w) from a where a.d between dateadd(day, -89, days.d) and days.d) as a90,
+          (select count(distinct w) from a where a.d <= days.d) as a_all
         from days""")
+
+    # 5. Active wallets per chain for each window ending on the cutoff day.
+    active_by_chain = run_sql(wallet_cte + f"""
+        select chain,
+          count(distinct iff(d > dateadd(day, -7, '{cutoff}'::date), w, null)) as a7,
+          count(distinct iff(d > dateadd(day, -30, '{cutoff}'::date), w, null)) as a30,
+          count(distinct iff(d > dateadd(day, -90, '{cutoff}'::date), w, null)) as a90,
+          count(distinct w) as a_all
+        from a group by chain""")
 
     # Assemble one row per day, every chain present.
     by_day = {}
     def day(d):
         return by_day.setdefault(epoch_day_to_iso(d), {
             "supply": dict.fromkeys(CHAINS, 0.0), "volume": dict.fromkeys(CHAINS, 0.0),
-            "transfers": dict.fromkeys(CHAINS, 0), "a1": 0, "a7": 0, "a30": 0})
+            "transfers": dict.fromkeys(CHAINS, 0),
+            "a1": 0, "a7": 0, "a30": 0, "a90": 0, "a_all": 0})
     for r in supply:
         if r["chain"] in CHAINS:
             day(r["d"])["supply"][r["chain"]] = float(r["supply"])
@@ -106,33 +127,73 @@ def main(out_path):
         if r["chain"] in CHAINS:
             x = day(r["d"]); x["volume"][r["chain"]] = float(r["volume"]); x["transfers"][r["chain"]] = int(r["n"])
     for r in active:
-        x = day(r["d"]); x["a1"], x["a7"], x["a30"] = int(r["a1"]), int(r["a7"]), int(r["a30"])
+        x = day(r["d"])
+        for k in ("a1", "a7", "a30", "a90", "a_all"):
+            x[k] = int(r[k])
 
     dates = sorted(by_day)
+
+    tot_supply = [sum(by_day[d]["supply"].values()) for d in dates]
+    tot_volume = [sum(by_day[d]["volume"].values()) for d in dates]
+
+    def velocity(end, n):
+        """Volume over the window divided by average supply over the window."""
+        start = 0 if n is None else end - n + 1
+        if start < 0:
+            return None
+        avg_supply = sum(tot_supply[start:end + 1]) / (end - start + 1)
+        return round(sum(tot_volume[start:end + 1]) / avg_supply, 3) if avg_supply > 0 else None
+
     cum = dict.fromkeys(CHAINS, 0.0)
-    daily, vol_hist = [], []
-    for d in dates:
+    daily = []
+    for i, d in enumerate(dates):
         x = by_day[d]
         for c in CHAINS:
             cum[c] += x["volume"][c]
-        vol_hist.append(sum(x["volume"].values()))
-        total_supply = sum(x["supply"].values())
-        vol7 = sum(vol_hist[-7:])
-        velocity = round(vol7 / total_supply, 3) if len(vol_hist) >= 7 and total_supply > 0 else None
         daily.append({
             "date": d,
-            "supply": {c: round(x["supply"][c], 2) for c in CHAINS},
-            "supply_total": round(total_supply, 2),
-            "volume": {c: round(x["volume"][c], 2) for c in CHAINS},
-            "cumulative_volume": {c: round(cum[c], 2) for c in CHAINS},
-            "cumulative_volume_total": round(sum(cum.values()), 2),
+            "supply": {c: r2(x["supply"][c]) for c in CHAINS},
+            "supply_total": r2(tot_supply[i]),
+            "volume": {c: r2(x["volume"][c]) for c in CHAINS},
+            "volume_total": r2(tot_volume[i]),
+            "cumulative_volume": {c: r2(cum[c]) for c in CHAINS},
+            "cumulative_volume_total": r2(sum(cum.values())),
             "transfers": dict(x["transfers"]),
             "transfers_total": sum(x["transfers"].values()),
-            "active_wallets_1d": x["a1"],
-            "active_wallets_7d": x["a7"],
-            "active_wallets_30d": x["a30"],
-            "velocity_7d": velocity,
+            "active_wallets": {"1d": x["a1"], "7d": x["a7"], "30d": x["a30"],
+                               "90d": x["a90"], "all": x["a_all"]},
+            "velocity": {w: velocity(i, n) for w, n in WINDOWS.items() if w != "all"},
         })
+
+    # Window summaries ending on the last day.
+    last_i = len(dates) - 1
+    chain_active = {r["chain"]: r for r in active_by_chain}
+    windows = {}
+    for w, n in WINDOWS.items():
+        start = 0 if n is None else max(0, last_i - n + 1)
+        span = dates[start:last_i + 1]
+        prev_i = None if n is None else last_i - n          # day before the window
+        supply_before = (tot_supply[prev_i] if prev_i is not None and prev_i >= 0 else 0.0)
+        supply_before_by_chain = (by_day[dates[prev_i]]["supply"] if prev_i is not None and prev_i >= 0
+                                  else dict.fromkeys(CHAINS, 0.0))
+        key = {"7d": "a7", "30d": "a30", "90d": "a90", "all": "a_all"}[w]
+        windows[w] = {
+            "start": span[0],
+            "end": span[-1],
+            "days": len(span),
+            "volume": r2(sum(tot_volume[start:last_i + 1])),
+            "volume_by_chain": {c: r2(sum(by_day[d]["volume"][c] for d in span)) for c in CHAINS},
+            "transfers": sum(sum(by_day[d]["transfers"].values()) for d in span),
+            "transfers_by_chain": {c: sum(by_day[d]["transfers"][c] for d in span) for c in CHAINS},
+            "active_wallets": by_day[dates[last_i]][key],
+            "active_wallets_by_chain": {c: int(chain_active[c][key]) if c in chain_active else 0 for c in CHAINS},
+            "velocity": velocity(last_i, n),
+            "supply_change": r2(tot_supply[last_i] - supply_before),
+            "supply_change_by_chain": {c: r2(by_day[dates[last_i]]["supply"][c] - supply_before_by_chain[c]) for c in CHAINS},
+            # No percentage against pre-launch test balances (under 1M OUSD).
+            "supply_change_pct": (round((tot_supply[last_i] / supply_before - 1) * 100, 2)
+                                  if supply_before >= 1_000_000 else None),
+        }
 
     last = daily[-1]
     feed = {
@@ -141,27 +202,30 @@ def main(out_path):
         "data_through": last["date"],
         "units": {"amounts": "OUSD (1 OUSD = 1 USD)", "dates": "UTC calendar days"},
         "chains": CHAINS,
+        "default_window": DEFAULT_WINDOW,
         "headline": {
             "total_ousd": last["supply_total"],
             "total_ousd_by_chain": last["supply"],
-            "active_wallets_30d": last["active_wallets_30d"],
-            "active_wallets_7d": last["active_wallets_7d"],
+            "active_wallets": windows[DEFAULT_WINDOW]["active_wallets"],
             "total_volume_settled": last["cumulative_volume_total"],
-            "velocity_7d": last["velocity_7d"],
+            "velocity": windows[DEFAULT_WINDOW]["velocity"],
         },
+        "windows": windows,
         "daily": daily,
         "definitions": {
             "supply": "OUSD in circulation on each chain at the end of the UTC day.",
             "volume": "Sum of OUSD transfers. Mints and burns are excluded.",
             "transfers": "Number of OUSD transfers. Mints and burns are excluded.",
-            "active_wallets": "Distinct addresses that sent or received a transfer in the window (1, 7 or 30 days), counted across all chains.",
-            "velocity_7d": "Transfer volume over the last 7 days divided by supply at the end of the day.",
+            "active_wallets": "Distinct addresses that sent or received a transfer in the window, counted across all chains. 'all' counts every address active since launch.",
+            "velocity": "Transfer volume over the window divided by average daily supply over the same window. The headline uses 30 days.",
+            "windows": "7d, 30d and 90d are the trailing days ending on data_through; all runs from launch. supply_change compares data_through with the day before the window starts; supply_change_pct is null when that day held under 1M OUSD (pre-launch test balances).",
         },
     }
     with open(out_path, "w") as f:
         json.dump(feed, f, indent=1)
     print(f"wrote {out_path}: {len(daily)} days, {dates[0]} to {last['date']}")
     print(json.dumps(feed["headline"], indent=1))
+    print(json.dumps({w: {k: v for k, v in s.items() if not k.endswith("by_chain")} for w, s in windows.items()}, indent=1))
 
 
 if __name__ == "__main__":
