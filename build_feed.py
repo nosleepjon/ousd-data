@@ -104,6 +104,18 @@ def main(out_path):
           (select count(distinct w) from a where a.d <= days.d) as a_all
         from days""")
 
+    # 4b. The same daily counts, per chain.
+    active_chain_daily = run_sql(wallet_cte + """,
+        days as (select distinct to_date(hour_start) as d, chain from OZARK_CHAIN.OUSD.CURRENT_HOLDER_HOURS
+                 where to_date(hour_start) <= '""" + cutoff + """')
+        select days.d as d, days.chain as chain,
+          (select count(distinct w) from a where a.chain = days.chain and a.d = days.d) as a1,
+          (select count(distinct w) from a where a.chain = days.chain and a.d between dateadd(day, -6, days.d) and days.d) as a7,
+          (select count(distinct w) from a where a.chain = days.chain and a.d between dateadd(day, -29, days.d) and days.d) as a30,
+          (select count(distinct w) from a where a.chain = days.chain and a.d between dateadd(day, -89, days.d) and days.d) as a90,
+          (select count(distinct w) from a where a.chain = days.chain and a.d <= days.d) as a_all
+        from days""")
+
     # 5. Active wallets per chain for each window ending on the cutoff day.
     active_by_chain = run_sql(wallet_cte + f"""
         select chain,
@@ -119,7 +131,8 @@ def main(out_path):
         return by_day.setdefault(epoch_day_to_iso(d), {
             "supply": dict.fromkeys(CHAINS, 0.0), "volume": dict.fromkeys(CHAINS, 0.0),
             "transfers": dict.fromkeys(CHAINS, 0),
-            "a1": 0, "a7": 0, "a30": 0, "a90": 0, "a_all": 0})
+            "a1": 0, "a7": 0, "a30": 0, "a90": 0, "a_all": 0,
+            "ac": {k: dict.fromkeys(CHAINS, 0) for k in ("a1", "a7", "a30", "a90", "a_all")}})
     for r in supply:
         if r["chain"] in CHAINS:
             day(r["d"])["supply"][r["chain"]] = float(r["supply"])
@@ -130,6 +143,11 @@ def main(out_path):
         x = day(r["d"])
         for k in ("a1", "a7", "a30", "a90", "a_all"):
             x[k] = int(r[k])
+    for r in active_chain_daily:
+        if r["chain"] in CHAINS:
+            x = day(r["d"])
+            for k in ("a1", "a7", "a30", "a90", "a_all"):
+                x["ac"][k][r["chain"]] = int(r[k])
 
     dates = sorted(by_day)
 
@@ -162,6 +180,8 @@ def main(out_path):
             "transfers_total": sum(x["transfers"].values()),
             "active_wallets": {"1d": x["a1"], "7d": x["a7"], "30d": x["a30"],
                                "90d": x["a90"], "all": x["a_all"]},
+            "active_wallets_by_chain": {w: dict(x["ac"][k]) for w, k in
+                                        (("1d", "a1"), ("7d", "a7"), ("30d", "a30"), ("90d", "a90"), ("all", "a_all"))},
             "velocity": {w: velocity(i, n) for w, n in WINDOWS.items() if w != "all"},
         })
 

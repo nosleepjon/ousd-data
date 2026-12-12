@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-12T02:59:53Z",
+ "generated_at": "2026-12-12T03:15:25Z",
  "data_through": "2026-12-11",
  "units": {
   "amounts": "OUSD (1 OUSD = 1 USD)",
@@ -205,6 +205,38 @@
     "90d": 0,
     "all": 0
    },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 0,
+     "ethereum": 0,
+     "solana": 0,
+     "tempo": 0
+    },
+    "7d": {
+     "base": 0,
+     "ethereum": 0,
+     "solana": 0,
+     "tempo": 0
+    },
+    "30d": {
+     "base": 0,
+     "ethereum": 0,
+     "solana": 0,
+     "tempo": 0
+    },
+    "90d": {
+     "base": 0,
+     "ethereum": 0,
+     "solana": 0,
+     "tempo": 0
+    },
+    "all": {
+     "base": 0,
+     "ethereum": 0,
+     "solana": 0,
+     "tempo": 0
+    }
+   },
    "velocity": {
     "7d": null,
     "30d": null,
@@ -247,6 +279,38 @@
     "30d": 24,
     "90d": 24,
     "all": 24
+   },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 11,
+     "ethereum": 5,
+     "solana": 3,
+     "tempo": 5
+    },
+    "7d": {
+     "base": 11,
+     "ethereum": 5,
+     "solana": 3,
+     "tempo": 5
+    },
+    "30d": {
+     "base": 11,
+     "ethereum": 5,
+     "solana": 3,
+     "tempo": 5
+    },
+    "90d": {
+     "base": 11,
+     "ethereum": 5,
+     "solana": 3,
+     "tempo": 5
+    },
+    "all": {
+     "base": 11,
+     "ethereum": 5,
+     "solana": 3,
+     "tempo": 5
+    }
    },
    "velocity": {
     "7d": null,
@@ -291,6 +355,38 @@
     "90d": 29,
     "all": 29
    },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 0,
+     "ethereum": 3,
+     "solana": 2,
+     "tempo": 4
+    },
+    "7d": {
+     "base": 11,
+     "ethereum": 6,
+     "solana": 4,
+     "tempo": 8
+    },
+    "30d": {
+     "base": 11,
+     "ethereum": 6,
+     "solana": 4,
+     "tempo": 8
+    },
+    "90d": {
+     "base": 11,
+     "ethereum": 6,
+     "solana": 4,
+     "tempo": 8
+    },
+    "all": {
+     "base": 11,
+     "ethereum": 6,
+     "solana": 4,
+     "tempo": 8
+    }
+   },
    "velocity": {
     "7d": null,
     "30d": null,
@@ -333,6 +429,38 @@
     "30d": 29,
     "90d": 29,
     "all": 29
+   },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 0,
+     "ethereum": 0,
+     "solana": 0,
+     "tempo": 0
+    },
+    "7d": {
+     "base": 11,
+     "ethereum": 6,
+     "solana": 4,
+     "tempo": 8
+    },
+    "30d": {
+     "base": 11,
+     "ethereum": 6,
+     "solana": 4,
+     "tempo": 8
+    },
+    "90d": {
+     "base": 11,
+     "ethereum": 6,
+     "solana": 4,
+     "tempo": 8
+    },
+    "all": {
+     "base": 11,
+     "ethereum": 6,
+     "solana": 4,
+     "tempo": 8
+    }
    },
    "velocity": {
     "7d": null,
@@ -377,6 +505,38 @@
     "90d": 29,
     "all": 29
    },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 0,
+     "ethereum": 0,
+     "solana": 0,
+     "tempo": 0
+    },
+    "7d": {
+     "base": 11,
+     "ethereum": 6,
+     "solana": 4,
+     "tempo": 8
+    },
+    "30d": {
+     "base": 11,
+     "ethereum": 6,
+     "solana": 4,
+     "tempo": 8
+    },
+    "90d": {
+     "base": 11,
+     "ethereum": 6,
+     "solana": 4,
+     "tempo": 8
+    },
+    "all": {
+     "base": 11,
+     "ethereum": 6,
+     "solana": 4,
+     "tempo": 8
+    }
+   },
    "velocity": {
     "7d": null,
     "30d": null,
@@ -419,6 +579,38 @@
     "30d": 48,
     "90d": 48,
     "all": 48
+   },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 9,
+     "ethereum": 9,
+     "solana": 7,
+     "tempo": 8
+    },
+    "7d": {
+     "base": 16,
+     "ethereum": 13,
+     "solana": 9,
+     "tempo": 10
+    },
+    "30d": {
+     "base": 16,
+     "ethereum": 13,
+     "solana": 9,
+     "tempo": 10
+    },
+    "90d": {
+     "base": 16,
+     "ethereum": 13,
+     "solana": 9,
+     "tempo": 10
+    },
+    "all": {
+     "base": 16,
+     "ethereum": 13,
+     "solana": 9,
+     "tempo": 10
+    }
    },
    "velocity": {
     "7d": null,
@@ -463,6 +655,38 @@
     "90d": 52,
     "all": 52
    },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 2,
+     "ethereum": 2,
+     "solana": 0,
+     "tempo": 7
+    },
+    "7d": {
+     "base": 17,
+     "ethereum": 13,
+     "solana": 9,
+     "tempo": 13
+    },
+    "30d": {
+     "base": 17,
+     "ethereum": 13,
+     "solana": 9,
+     "tempo": 13
+    },
+    "90d": {
+     "base": 17,
+     "ethereum": 13,
+     "solana": 9,
+     "tempo": 13
+    },
+    "all": {
+     "base": 17,
+     "ethereum": 13,
+     "solana": 9,
+     "tempo": 13
+    }
+   },
    "velocity": {
     "7d": 0.028,
     "30d": null,
@@ -505,6 +729,38 @@
     "30d": 54,
     "90d": 54,
     "all": 54
+   },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 0,
+     "ethereum": 2,
+     "solana": 2,
+     "tempo": 3
+    },
+    "7d": {
+     "base": 17,
+     "ethereum": 13,
+     "solana": 10,
+     "tempo": 14
+    },
+    "30d": {
+     "base": 17,
+     "ethereum": 13,
+     "solana": 10,
+     "tempo": 14
+    },
+    "90d": {
+     "base": 17,
+     "ethereum": 13,
+     "solana": 10,
+     "tempo": 14
+    },
+    "all": {
+     "base": 17,
+     "ethereum": 13,
+     "solana": 10,
+     "tempo": 14
+    }
    },
    "velocity": {
     "7d": 0.028,
@@ -549,6 +805,38 @@
     "90d": 67,
     "all": 67
    },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 6,
+     "ethereum": 6,
+     "solana": 7,
+     "tempo": 7
+    },
+    "7d": {
+     "base": 12,
+     "ethereum": 15,
+     "solana": 13,
+     "tempo": 16
+    },
+    "30d": {
+     "base": 19,
+     "ethereum": 16,
+     "solana": 14,
+     "tempo": 18
+    },
+    "90d": {
+     "base": 19,
+     "ethereum": 16,
+     "solana": 14,
+     "tempo": 18
+    },
+    "all": {
+     "base": 19,
+     "ethereum": 16,
+     "solana": 14,
+     "tempo": 18
+    }
+   },
    "velocity": {
     "7d": 0.03,
     "30d": null,
@@ -591,6 +879,38 @@
     "30d": 78,
     "90d": 78,
     "all": 78
+   },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 5,
+     "ethereum": 5,
+     "solana": 4,
+     "tempo": 12
+    },
+    "7d": {
+     "base": 13,
+     "ethereum": 14,
+     "solana": 15,
+     "tempo": 22
+    },
+    "30d": {
+     "base": 20,
+     "ethereum": 18,
+     "solana": 16,
+     "tempo": 24
+    },
+    "90d": {
+     "base": 20,
+     "ethereum": 18,
+     "solana": 16,
+     "tempo": 24
+    },
+    "all": {
+     "base": 20,
+     "ethereum": 18,
+     "solana": 16,
+     "tempo": 24
+    }
    },
    "velocity": {
     "7d": 0.031,
@@ -635,6 +955,38 @@
     "90d": 78,
     "all": 78
    },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 0,
+     "ethereum": 0,
+     "solana": 0,
+     "tempo": 0
+    },
+    "7d": {
+     "base": 13,
+     "ethereum": 14,
+     "solana": 15,
+     "tempo": 22
+    },
+    "30d": {
+     "base": 20,
+     "ethereum": 18,
+     "solana": 16,
+     "tempo": 24
+    },
+    "90d": {
+     "base": 20,
+     "ethereum": 18,
+     "solana": 16,
+     "tempo": 24
+    },
+    "all": {
+     "base": 20,
+     "ethereum": 18,
+     "solana": 16,
+     "tempo": 24
+    }
+   },
    "velocity": {
     "7d": 0.031,
     "30d": null,
@@ -677,6 +1029,38 @@
     "30d": 78,
     "90d": 78,
     "all": 78
+   },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 0,
+     "ethereum": 0,
+     "solana": 0,
+     "tempo": 0
+    },
+    "7d": {
+     "base": 13,
+     "ethereum": 14,
+     "solana": 15,
+     "tempo": 22
+    },
+    "30d": {
+     "base": 20,
+     "ethereum": 18,
+     "solana": 16,
+     "tempo": 24
+    },
+    "90d": {
+     "base": 20,
+     "ethereum": 18,
+     "solana": 16,
+     "tempo": 24
+    },
+    "all": {
+     "base": 20,
+     "ethereum": 18,
+     "solana": 16,
+     "tempo": 24
+    }
    },
    "velocity": {
     "7d": 0.031,
@@ -721,6 +1105,38 @@
     "90d": 93,
     "all": 93
    },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 7,
+     "ethereum": 5,
+     "solana": 10,
+     "tempo": 15
+    },
+    "7d": {
+     "base": 12,
+     "ethereum": 12,
+     "solana": 17,
+     "tempo": 27
+    },
+    "30d": {
+     "base": 21,
+     "ethereum": 22,
+     "solana": 20,
+     "tempo": 30
+    },
+    "90d": {
+     "base": 21,
+     "ethereum": 22,
+     "solana": 20,
+     "tempo": 30
+    },
+    "all": {
+     "base": 21,
+     "ethereum": 22,
+     "solana": 20,
+     "tempo": 30
+    }
+   },
    "velocity": {
     "7d": 0.035,
     "30d": null,
@@ -763,6 +1179,38 @@
     "30d": 103,
     "90d": 103,
     "all": 103
+   },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 9,
+     "ethereum": 5,
+     "solana": 7,
+     "tempo": 13
+    },
+    "7d": {
+     "base": 16,
+     "ethereum": 15,
+     "solana": 19,
+     "tempo": 32
+    },
+    "30d": {
+     "base": 22,
+     "ethereum": 23,
+     "solana": 22,
+     "tempo": 36
+    },
+    "90d": {
+     "base": 22,
+     "ethereum": 23,
+     "solana": 22,
+     "tempo": 36
+    },
+    "all": {
+     "base": 22,
+     "ethereum": 23,
+     "solana": 22,
+     "tempo": 36
+    }
    },
    "velocity": {
     "7d": 0.047,
@@ -807,6 +1255,38 @@
     "90d": 131,
     "all": 131
    },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 10,
+     "ethereum": 17,
+     "solana": 9,
+     "tempo": 17
+    },
+    "7d": {
+     "base": 19,
+     "ethereum": 26,
+     "solana": 22,
+     "tempo": 40
+    },
+    "30d": {
+     "base": 25,
+     "ethereum": 34,
+     "solana": 26,
+     "tempo": 46
+    },
+    "90d": {
+     "base": 25,
+     "ethereum": 34,
+     "solana": 26,
+     "tempo": 46
+    },
+    "all": {
+     "base": 25,
+     "ethereum": 34,
+     "solana": 26,
+     "tempo": 46
+    }
+   },
    "velocity": {
     "7d": 0.001,
     "30d": null,
@@ -849,6 +1329,38 @@
     "30d": 164,
     "90d": 164,
     "all": 164
+   },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 20,
+     "ethereum": 18,
+     "solana": 6,
+     "tempo": 25
+    },
+    "7d": {
+     "base": 27,
+     "ethereum": 32,
+     "solana": 23,
+     "tempo": 49
+    },
+    "30d": {
+     "base": 35,
+     "ethereum": 42,
+     "solana": 30,
+     "tempo": 57
+    },
+    "90d": {
+     "base": 35,
+     "ethereum": 42,
+     "solana": 30,
+     "tempo": 57
+    },
+    "all": {
+     "base": 35,
+     "ethereum": 42,
+     "solana": 30,
+     "tempo": 57
+    }
    },
    "velocity": {
     "7d": 0.001,
@@ -893,6 +1405,38 @@
     "90d": 177,
     "all": 177
    },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 9,
+     "ethereum": 15,
+     "solana": 3,
+     "tempo": 25
+    },
+    "7d": {
+     "base": 28,
+     "ethereum": 35,
+     "solana": 22,
+     "tempo": 53
+    },
+    "30d": {
+     "base": 36,
+     "ethereum": 45,
+     "solana": 30,
+     "tempo": 66
+    },
+    "90d": {
+     "base": 36,
+     "ethereum": 45,
+     "solana": 30,
+     "tempo": 66
+    },
+    "all": {
+     "base": 36,
+     "ethereum": 45,
+     "solana": 30,
+     "tempo": 66
+    }
+   },
    "velocity": {
     "7d": 0.001,
     "30d": null,
@@ -935,6 +1479,38 @@
     "30d": 183,
     "90d": 183,
     "all": 183
+   },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 0,
+     "ethereum": 7,
+     "solana": 5,
+     "tempo": 7
+    },
+    "7d": {
+     "base": 28,
+     "ethereum": 36,
+     "solana": 23,
+     "tempo": 57
+    },
+    "30d": {
+     "base": 36,
+     "ethereum": 46,
+     "solana": 31,
+     "tempo": 70
+    },
+    "90d": {
+     "base": 36,
+     "ethereum": 46,
+     "solana": 31,
+     "tempo": 70
+    },
+    "all": {
+     "base": 36,
+     "ethereum": 46,
+     "solana": 31,
+     "tempo": 70
+    }
    },
    "velocity": {
     "7d": 0.001,
@@ -979,6 +1555,38 @@
     "90d": 183,
     "all": 183
    },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 0,
+     "ethereum": 0,
+     "solana": 0,
+     "tempo": 0
+    },
+    "7d": {
+     "base": 28,
+     "ethereum": 36,
+     "solana": 23,
+     "tempo": 57
+    },
+    "30d": {
+     "base": 36,
+     "ethereum": 46,
+     "solana": 31,
+     "tempo": 70
+    },
+    "90d": {
+     "base": 36,
+     "ethereum": 46,
+     "solana": 31,
+     "tempo": 70
+    },
+    "all": {
+     "base": 36,
+     "ethereum": 46,
+     "solana": 31,
+     "tempo": 70
+    }
+   },
    "velocity": {
     "7d": 0.001,
     "30d": null,
@@ -1021,6 +1629,38 @@
     "30d": 208,
     "90d": 208,
     "all": 208
+   },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 13,
+     "ethereum": 14,
+     "solana": 10,
+     "tempo": 23
+    },
+    "7d": {
+     "base": 30,
+     "ethereum": 38,
+     "solana": 24,
+     "tempo": 64
+    },
+    "30d": {
+     "base": 40,
+     "ethereum": 50,
+     "solana": 34,
+     "tempo": 84
+    },
+    "90d": {
+     "base": 40,
+     "ethereum": 50,
+     "solana": 34,
+     "tempo": 84
+    },
+    "all": {
+     "base": 40,
+     "ethereum": 50,
+     "solana": 34,
+     "tempo": 84
+    }
    },
    "velocity": {
     "7d": 0.001,
@@ -1065,6 +1705,38 @@
     "90d": 245,
     "all": 245
    },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 15,
+     "ethereum": 11,
+     "solana": 12,
+     "tempo": 54
+    },
+    "7d": {
+     "base": 35,
+     "ethereum": 39,
+     "solana": 26,
+     "tempo": 88
+    },
+    "30d": {
+     "base": 44,
+     "ethereum": 52,
+     "solana": 39,
+     "tempo": 110
+    },
+    "90d": {
+     "base": 44,
+     "ethereum": 52,
+     "solana": 39,
+     "tempo": 110
+    },
+    "all": {
+     "base": 44,
+     "ethereum": 52,
+     "solana": 39,
+     "tempo": 110
+    }
+   },
    "velocity": {
     "7d": 5.037,
     "30d": null,
@@ -1107,6 +1779,38 @@
     "30d": 452,
     "90d": 452,
     "all": 452
+   },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 98,
+     "ethereum": 43,
+     "solana": 41,
+     "tempo": 82
+    },
+    "7d": {
+     "base": 121,
+     "ethereum": 64,
+     "solana": 54,
+     "tempo": 140
+    },
+    "30d": {
+     "base": 132,
+     "ethereum": 83,
+     "solana": 72,
+     "tempo": 165
+    },
+    "90d": {
+     "base": 132,
+     "ethereum": 83,
+     "solana": 72,
+     "tempo": 165
+    },
+    "all": {
+     "base": 132,
+     "ethereum": 83,
+     "solana": 72,
+     "tempo": 165
+    }
    },
    "velocity": {
     "7d": 3.738,
@@ -1151,6 +1855,38 @@
     "90d": 690,
     "all": 690
    },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 159,
+     "ethereum": 29,
+     "solana": 78,
+     "tempo": 100
+    },
+    "7d": {
+     "base": 224,
+     "ethereum": 67,
+     "solana": 106,
+     "tempo": 202
+    },
+    "30d": {
+     "base": 243,
+     "ethereum": 92,
+     "solana": 125,
+     "tempo": 230
+    },
+    "90d": {
+     "base": 243,
+     "ethereum": 92,
+     "solana": 125,
+     "tempo": 230
+    },
+    "all": {
+     "base": 243,
+     "ethereum": 92,
+     "solana": 125,
+     "tempo": 230
+    }
+   },
    "velocity": {
     "7d": 6.917,
     "30d": null,
@@ -1193,6 +1929,38 @@
     "30d": 797,
     "90d": 797,
     "all": 797
+   },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 83,
+     "ethereum": 33,
+     "solana": 31,
+     "tempo": 67
+    },
+    "7d": {
+     "base": 261,
+     "ethereum": 80,
+     "solana": 122,
+     "tempo": 225
+    },
+    "30d": {
+     "base": 282,
+     "ethereum": 109,
+     "solana": 141,
+     "tempo": 265
+    },
+    "90d": {
+     "base": 282,
+     "ethereum": 109,
+     "solana": 141,
+     "tempo": 265
+    },
+    "all": {
+     "base": 282,
+     "ethereum": 109,
+     "solana": 141,
+     "tempo": 265
+    }
    },
    "velocity": {
     "7d": 5.452,
@@ -1237,6 +2005,38 @@
     "90d": 851,
     "all": 851
    },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 70,
+     "ethereum": 11,
+     "solana": 20,
+     "tempo": 43
+    },
+    "7d": {
+     "base": 288,
+     "ethereum": 80,
+     "solana": 133,
+     "tempo": 239
+    },
+    "30d": {
+     "base": 309,
+     "ethereum": 110,
+     "solana": 153,
+     "tempo": 279
+    },
+    "90d": {
+     "base": 309,
+     "ethereum": 110,
+     "solana": 153,
+     "tempo": 279
+    },
+    "all": {
+     "base": 309,
+     "ethereum": 110,
+     "solana": 153,
+     "tempo": 279
+    }
+   },
    "velocity": {
     "7d": 4.328,
     "30d": null,
@@ -1279,6 +2079,38 @@
     "30d": 899,
     "90d": 899,
     "all": 899
+   },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 48,
+     "ethereum": 3,
+     "solana": 23,
+     "tempo": 31
+    },
+    "7d": {
+     "base": 310,
+     "ethereum": 80,
+     "solana": 147,
+     "tempo": 251
+    },
+    "30d": {
+     "base": 331,
+     "ethereum": 110,
+     "solana": 167,
+     "tempo": 291
+    },
+    "90d": {
+     "base": 331,
+     "ethereum": 110,
+     "solana": 167,
+     "tempo": 291
+    },
+    "all": {
+     "base": 331,
+     "ethereum": 110,
+     "solana": 167,
+     "tempo": 291
+    }
    },
    "velocity": {
     "7d": 3.586,
@@ -1323,6 +2155,38 @@
     "90d": 979,
     "all": 979
    },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 44,
+     "ethereum": 42,
+     "solana": 13,
+     "tempo": 82
+    },
+    "7d": {
+     "base": 322,
+     "ethereum": 86,
+     "solana": 149,
+     "tempo": 303
+    },
+    "30d": {
+     "base": 343,
+     "ethereum": 119,
+     "solana": 170,
+     "tempo": 347
+    },
+    "90d": {
+     "base": 343,
+     "ethereum": 119,
+     "solana": 170,
+     "tempo": 347
+    },
+    "all": {
+     "base": 343,
+     "ethereum": 119,
+     "solana": 170,
+     "tempo": 347
+    }
+   },
    "velocity": {
     "7d": 3.648,
     "30d": null,
@@ -1365,6 +2229,38 @@
     "30d": 1075,
     "90d": 1075,
     "all": 1075
+   },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 81,
+     "ethereum": 23,
+     "solana": 23,
+     "tempo": 85
+    },
+    "7d": {
+     "base": 361,
+     "ethereum": 88,
+     "solana": 159,
+     "tempo": 320
+    },
+    "30d": {
+     "base": 385,
+     "ethereum": 123,
+     "solana": 182,
+     "tempo": 385
+    },
+    "90d": {
+     "base": 385,
+     "ethereum": 123,
+     "solana": 182,
+     "tempo": 385
+    },
+    "all": {
+     "base": 385,
+     "ethereum": 123,
+     "solana": 182,
+     "tempo": 385
+    }
    },
    "velocity": {
     "7d": 2.732,
@@ -1409,6 +2305,38 @@
     "90d": 1378,
     "all": 1378
    },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 59,
+     "ethereum": 41,
+     "solana": 217,
+     "tempo": 102
+    },
+    "7d": {
+     "base": 340,
+     "ethereum": 93,
+     "solana": 333,
+     "tempo": 329
+    },
+    "30d": {
+     "base": 408,
+     "ethereum": 149,
+     "solana": 380,
+     "tempo": 441
+    },
+    "90d": {
+     "base": 408,
+     "ethereum": 149,
+     "solana": 380,
+     "tempo": 441
+    },
+    "all": {
+     "base": 408,
+     "ethereum": 149,
+     "solana": 380,
+     "tempo": 441
+    }
+   },
    "velocity": {
     "7d": 2.489,
     "30d": null,
@@ -1451,6 +2379,38 @@
     "30d": 1692,
     "90d": 1692,
     "all": 1692
+   },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 61,
+     "ethereum": 44,
+     "solana": 246,
+     "tempo": 111
+    },
+    "7d": {
+     "base": 259,
+     "ethereum": 101,
+     "solana": 500,
+     "tempo": 336
+    },
+    "30d": {
+     "base": 428,
+     "ethereum": 165,
+     "solana": 597,
+     "tempo": 502
+    },
+    "90d": {
+     "base": 428,
+     "ethereum": 165,
+     "solana": 597,
+     "tempo": 502
+    },
+    "all": {
+     "base": 428,
+     "ethereum": 165,
+     "solana": 597,
+     "tempo": 502
+    }
    },
    "velocity": {
     "7d": 0.992,
@@ -1495,6 +2455,38 @@
     "90d": 2015,
     "all": 2015
    },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 52,
+     "ethereum": 53,
+     "solana": 203,
+     "tempo": 182
+    },
+    "7d": {
+     "base": 240,
+     "ethereum": 114,
+     "solana": 645,
+     "tempo": 441
+    },
+    "30d": {
+     "base": 441,
+     "ethereum": 179,
+     "solana": 763,
+     "tempo": 632
+    },
+    "90d": {
+     "base": 441,
+     "ethereum": 179,
+     "solana": 763,
+     "tempo": 632
+    },
+    "all": {
+     "base": 441,
+     "ethereum": 179,
+     "solana": 763,
+     "tempo": 632
+    }
+   },
    "velocity": {
     "7d": 0.82,
     "30d": 9.739,
@@ -1537,6 +2529,38 @@
     "30d": 2253,
     "90d": 2256,
     "all": 2256
+   },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 32,
+     "ethereum": 41,
+     "solana": 202,
+     "tempo": 124
+    },
+    "7d": {
+     "base": 209,
+     "ethereum": 132,
+     "solana": 807,
+     "tempo": 468
+    },
+    "30d": {
+     "base": 446,
+     "ethereum": 197,
+     "solana": 937,
+     "tempo": 673
+    },
+    "90d": {
+     "base": 448,
+     "ethereum": 197,
+     "solana": 937,
+     "tempo": 674
+    },
+    "all": {
+     "base": 448,
+     "ethereum": 197,
+     "solana": 937,
+     "tempo": 674
+    }
    },
    "velocity": {
     "7d": 0.824,
@@ -1581,6 +2605,38 @@
     "90d": 2450,
     "all": 2450
    },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 34,
+     "ethereum": 29,
+     "solana": 207,
+     "tempo": 44
+    },
+    "7d": {
+     "base": 193,
+     "ethereum": 137,
+     "solana": 959,
+     "tempo": 468
+    },
+    "30d": {
+     "base": 456,
+     "ethereum": 201,
+     "solana": 1102,
+     "tempo": 687
+    },
+    "90d": {
+     "base": 458,
+     "ethereum": 202,
+     "solana": 1102,
+     "tempo": 688
+    },
+    "all": {
+     "base": 458,
+     "ethereum": 202,
+     "solana": 1102,
+     "tempo": 688
+    }
+   },
    "velocity": {
     "7d": 0.806,
     "30d": 8.128,
@@ -1623,6 +2679,38 @@
     "30d": 2700,
     "90d": 2704,
     "all": 2704
+   },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 46,
+     "ethereum": 44,
+     "solana": 264,
+     "tempo": 107
+    },
+    "7d": {
+     "base": 187,
+     "ethereum": 122,
+     "solana": 1162,
+     "tempo": 467
+    },
+    "30d": {
+     "base": 465,
+     "ethereum": 206,
+     "solana": 1306,
+     "tempo": 723
+    },
+    "90d": {
+     "base": 467,
+     "ethereum": 207,
+     "solana": 1306,
+     "tempo": 724
+    },
+    "all": {
+     "base": 467,
+     "ethereum": 207,
+     "solana": 1306,
+     "tempo": 724
+    }
    },
    "velocity": {
     "7d": 0.342,
@@ -1667,6 +2755,38 @@
     "90d": 3153,
     "all": 3153
    },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 124,
+     "ethereum": 45,
+     "solana": 392,
+     "tempo": 89
+    },
+    "7d": {
+     "base": 226,
+     "ethereum": 122,
+     "solana": 1497,
+     "tempo": 458
+    },
+    "30d": {
+     "base": 538,
+     "ethereum": 213,
+     "solana": 1648,
+     "tempo": 750
+    },
+    "90d": {
+     "base": 540,
+     "ethereum": 214,
+     "solana": 1648,
+     "tempo": 751
+    },
+    "all": {
+     "base": 540,
+     "ethereum": 214,
+     "solana": 1648,
+     "tempo": 751
+    }
+   },
    "velocity": {
     "7d": 0.312,
     "30d": 7.064,
@@ -1709,6 +2829,38 @@
     "30d": 3973,
     "90d": 3983,
     "all": 3983
+   },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 556,
+     "ethereum": 32,
+     "solana": 271,
+     "tempo": 179
+    },
+    "7d": {
+     "base": 724,
+     "ethereum": 121,
+     "solana": 1533,
+     "tempo": 519
+    },
+    "30d": {
+     "base": 1052,
+     "ethereum": 218,
+     "solana": 1857,
+     "tempo": 846
+    },
+    "90d": {
+     "base": 1056,
+     "ethereum": 220,
+     "solana": 1859,
+     "tempo": 848
+    },
+    "all": {
+     "base": 1056,
+     "ethereum": 220,
+     "solana": 1859,
+     "tempo": 848
+    }
    },
    "velocity": {
     "7d": 0.333,
@@ -1753,6 +2905,38 @@
     "90d": 4306,
     "all": 4306
    },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 139,
+     "ethereum": 45,
+     "solana": 280,
+     "tempo": 171
+    },
+    "7d": {
+     "base": 759,
+     "ethereum": 127,
+     "solana": 1528,
+     "tempo": 536
+    },
+    "30d": {
+     "base": 1100,
+     "ethereum": 230,
+     "solana": 2051,
+     "tempo": 913
+    },
+    "90d": {
+     "base": 1105,
+     "ethereum": 232,
+     "solana": 2053,
+     "tempo": 916
+    },
+    "all": {
+     "base": 1105,
+     "ethereum": 232,
+     "solana": 2053,
+     "tempo": 916
+    }
+   },
    "velocity": {
     "7d": 0.286,
     "30d": 6.497,
@@ -1795,6 +2979,38 @@
     "30d": 4554,
     "90d": 4569,
     "all": 4569
+   },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 149,
+     "ethereum": 43,
+     "solana": 254,
+     "tempo": 160
+    },
+    "7d": {
+     "base": 804,
+     "ethereum": 121,
+     "solana": 1529,
+     "tempo": 492
+    },
+    "30d": {
+     "base": 1160,
+     "ethereum": 240,
+     "solana": 2208,
+     "tempo": 946
+    },
+    "90d": {
+     "base": 1165,
+     "ethereum": 242,
+     "solana": 2211,
+     "tempo": 951
+    },
+    "all": {
+     "base": 1165,
+     "ethereum": 242,
+     "solana": 2211,
+     "tempo": 951
+    }
    },
    "velocity": {
     "7d": 0.366,
@@ -1839,6 +3055,38 @@
     "90d": 4749,
     "all": 4749
    },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 74,
+     "ethereum": 26,
+     "solana": 207,
+     "tempo": 82
+    },
+    "7d": {
+     "base": 817,
+     "ethereum": 114,
+     "solana": 1516,
+     "tempo": 428
+    },
+    "30d": {
+     "base": 1180,
+     "ethereum": 242,
+     "solana": 2347,
+     "tempo": 958
+    },
+    "90d": {
+     "base": 1186,
+     "ethereum": 246,
+     "solana": 2352,
+     "tempo": 965
+    },
+    "all": {
+     "base": 1186,
+     "ethereum": 246,
+     "solana": 2352,
+     "tempo": 965
+    }
+   },
    "velocity": {
     "7d": 0.347,
     "30d": 5.905,
@@ -1881,6 +3129,38 @@
     "30d": 4957,
     "90d": 4987,
     "all": 4987
+   },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 133,
+     "ethereum": 24,
+     "solana": 192,
+     "tempo": 99
+    },
+    "7d": {
+     "base": 887,
+     "ethereum": 110,
+     "solana": 1497,
+     "tempo": 449
+    },
+    "30d": {
+     "base": 1250,
+     "ethereum": 241,
+     "solana": 2473,
+     "tempo": 993
+    },
+    "90d": {
+     "base": 1257,
+     "ethereum": 247,
+     "solana": 2480,
+     "tempo": 1003
+    },
+    "all": {
+     "base": 1257,
+     "ethereum": 247,
+     "solana": 2480,
+     "tempo": 1003
+    }
    },
    "velocity": {
     "7d": 0.347,
@@ -1925,6 +3205,38 @@
     "90d": 6847,
     "all": 6847
    },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 134,
+     "ethereum": 50,
+     "solana": 1880,
+     "tempo": 152
+    },
+    "7d": {
+     "base": 905,
+     "ethereum": 118,
+     "solana": 3080,
+     "tempo": 441
+    },
+    "30d": {
+     "base": 1279,
+     "ethereum": 257,
+     "solana": 4255,
+     "tempo": 1026
+    },
+    "90d": {
+     "base": 1286,
+     "ethereum": 263,
+     "solana": 4262,
+     "tempo": 1036
+    },
+    "all": {
+     "base": 1286,
+     "ethereum": 263,
+     "solana": 4262,
+     "tempo": 1036
+    }
+   },
    "velocity": {
     "7d": 0.337,
     "30d": 5.329,
@@ -1967,6 +3279,38 @@
     "30d": 7320,
     "90d": 7350,
     "all": 7350
+   },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 116,
+     "ethereum": 38,
+     "solana": 675,
+     "tempo": 87
+    },
+    "7d": {
+     "base": 850,
+     "ethereum": 115,
+     "solana": 3244,
+     "tempo": 437
+    },
+    "30d": {
+     "base": 1302,
+     "ethereum": 261,
+     "solana": 4713,
+     "tempo": 1044
+    },
+    "90d": {
+     "base": 1309,
+     "ethereum": 267,
+     "solana": 4720,
+     "tempo": 1054
+    },
+    "all": {
+     "base": 1309,
+     "ethereum": 267,
+     "solana": 4720,
+     "tempo": 1054
+    }
    },
    "velocity": {
     "7d": 0.373,
@@ -2011,6 +3355,38 @@
     "90d": 7794,
     "all": 7794
    },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 122,
+     "ethereum": 46,
+     "solana": 606,
+     "tempo": 108
+    },
+    "7d": {
+     "base": 501,
+     "ethereum": 126,
+     "solana": 3452,
+     "tempo": 396
+    },
+    "30d": {
+     "base": 1326,
+     "ethereum": 269,
+     "solana": 5092,
+     "tempo": 1070
+    },
+    "90d": {
+     "base": 1333,
+     "ethereum": 277,
+     "solana": 5100,
+     "tempo": 1084
+    },
+    "all": {
+     "base": 1333,
+     "ethereum": 277,
+     "solana": 5100,
+     "tempo": 1084
+    }
+   },
    "velocity": {
     "7d": 0.387,
     "30d": 5.03,
@@ -2053,6 +3429,38 @@
     "30d": 8149,
     "90d": 8195,
     "all": 8195
+   },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 121,
+     "ethereum": 37,
+     "solana": 585,
+     "tempo": 124
+    },
+    "7d": {
+     "base": 478,
+     "ethereum": 113,
+     "solana": 3612,
+     "tempo": 400
+    },
+    "30d": {
+     "base": 1352,
+     "ethereum": 272,
+     "solana": 5417,
+     "tempo": 1108
+    },
+    "90d": {
+     "base": 1359,
+     "ethereum": 282,
+     "solana": 5429,
+     "tempo": 1125
+    },
+    "all": {
+     "base": 1359,
+     "ethereum": 282,
+     "solana": 5429,
+     "tempo": 1125
+    }
    },
    "velocity": {
     "7d": 0.407,
@@ -2097,6 +3505,38 @@
     "90d": 8665,
     "all": 8665
    },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 121,
+     "ethereum": 53,
+     "solana": 649,
+     "tempo": 157
+    },
+    "7d": {
+     "base": 437,
+     "ethereum": 121,
+     "solana": 3847,
+     "tempo": 398
+    },
+    "30d": {
+     "base": 1368,
+     "ethereum": 279,
+     "solana": 5793,
+     "tempo": 1164
+    },
+    "90d": {
+     "base": 1377,
+     "ethereum": 296,
+     "solana": 5809,
+     "tempo": 1183
+    },
+    "all": {
+     "base": 1377,
+     "ethereum": 296,
+     "solana": 5809,
+     "tempo": 1183
+    }
+   },
    "velocity": {
     "7d": 0.371,
     "30d": 4.842,
@@ -2139,6 +3579,38 @@
     "30d": 8776,
     "90d": 8858,
     "all": 8858
+   },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 76,
+     "ethereum": 24,
+     "solana": 300,
+     "tempo": 95
+    },
+    "7d": {
+     "base": 432,
+     "ethereum": 119,
+     "solana": 3887,
+     "tempo": 409
+    },
+    "30d": {
+     "base": 1373,
+     "ethereum": 275,
+     "solana": 5957,
+     "tempo": 1171
+    },
+    "90d": {
+     "base": 1390,
+     "ethereum": 297,
+     "solana": 5976,
+     "tempo": 1195
+    },
+    "all": {
+     "base": 1390,
+     "ethereum": 297,
+     "solana": 5976,
+     "tempo": 1195
+    }
    },
    "velocity": {
     "7d": 0.429,
@@ -2183,6 +3655,38 @@
     "90d": 9032,
     "all": 9032
    },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 56,
+     "ethereum": 22,
+     "solana": 259,
+     "tempo": 76
+    },
+    "7d": {
+     "base": 359,
+     "ethereum": 114,
+     "solana": 3917,
+     "tempo": 411
+    },
+    "30d": {
+     "base": 1372,
+     "ethereum": 272,
+     "solana": 6114,
+     "tempo": 1174
+    },
+    "90d": {
+     "base": 1392,
+     "ethereum": 299,
+     "solana": 6133,
+     "tempo": 1208
+    },
+    "all": {
+     "base": 1392,
+     "ethereum": 299,
+     "solana": 6133,
+     "tempo": 1208
+    }
+   },
    "velocity": {
     "7d": 0.5,
     "30d": 4.638,
@@ -2225,6 +3729,38 @@
     "30d": 9337,
     "90d": 9440,
     "all": 9440
+   },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 129,
+     "ethereum": 46,
+     "solana": 662,
+     "tempo": 142
+    },
+    "7d": {
+     "base": 354,
+     "ethereum": 112,
+     "solana": 2784,
+     "tempo": 398
+    },
+    "30d": {
+     "base": 1390,
+     "ethereum": 279,
+     "solana": 6453,
+     "tempo": 1215
+    },
+    "90d": {
+     "base": 1410,
+     "ethereum": 307,
+     "solana": 6473,
+     "tempo": 1250
+    },
+    "all": {
+     "base": 1410,
+     "ethereum": 307,
+     "solana": 6473,
+     "tempo": 1250
+    }
    },
    "velocity": {
     "7d": 0.585,
@@ -2269,6 +3805,38 @@
     "90d": 9876,
     "all": 9876
    },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 105,
+     "ethereum": 57,
+     "solana": 719,
+     "tempo": 190
+    },
+    "7d": {
+     "base": 349,
+     "ethereum": 123,
+     "solana": 2799,
+     "tempo": 471
+    },
+    "30d": {
+     "base": 1404,
+     "ethereum": 297,
+     "solana": 6790,
+     "tempo": 1282
+    },
+    "90d": {
+     "base": 1424,
+     "ethereum": 325,
+     "solana": 6810,
+     "tempo": 1317
+    },
+    "all": {
+     "base": 1424,
+     "ethereum": 325,
+     "solana": 6810,
+     "tempo": 1317
+    }
+   },
    "velocity": {
     "7d": 0.689,
     "30d": 4.621,
@@ -2311,6 +3879,38 @@
     "30d": 10158,
     "90d": 10267,
     "all": 10267
+   },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 138,
+     "ethereum": 59,
+     "solana": 607,
+     "tempo": 149
+    },
+    "7d": {
+     "base": 351,
+     "ethereum": 127,
+     "solana": 2798,
+     "tempo": 504
+    },
+    "30d": {
+     "base": 1421,
+     "ethereum": 308,
+     "solana": 7101,
+     "tempo": 1328
+    },
+    "90d": {
+     "base": 1441,
+     "ethereum": 339,
+     "solana": 7121,
+     "tempo": 1366
+    },
+    "all": {
+     "base": 1441,
+     "ethereum": 339,
+     "solana": 7121,
+     "tempo": 1366
+    }
    },
    "velocity": {
     "7d": 0.777,
@@ -2355,6 +3955,38 @@
     "90d": 10697,
     "all": 10697
    },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 132,
+     "ethereum": 60,
+     "solana": 652,
+     "tempo": 198
+    },
+    "7d": {
+     "base": 354,
+     "ethereum": 137,
+     "solana": 2871,
+     "tempo": 552
+    },
+    "30d": {
+     "base": 1442,
+     "ethereum": 321,
+     "solana": 7421,
+     "tempo": 1384
+    },
+    "90d": {
+     "base": 1463,
+     "ethereum": 354,
+     "solana": 7443,
+     "tempo": 1437
+    },
+    "all": {
+     "base": 1463,
+     "ethereum": 354,
+     "solana": 7443,
+     "tempo": 1437
+    }
+   },
    "velocity": {
     "7d": 0.97,
     "30d": 4.279,
@@ -2397,6 +4029,38 @@
     "30d": 10994,
     "90d": 11227,
     "all": 11227
+   },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 156,
+     "ethereum": 62,
+     "solana": 691,
+     "tempo": 262
+    },
+    "7d": {
+     "base": 393,
+     "ethereum": 144,
+     "solana": 2911,
+     "tempo": 652
+    },
+    "30d": {
+     "base": 1432,
+     "ethereum": 316,
+     "solana": 7754,
+     "tempo": 1492
+    },
+    "90d": {
+     "base": 1490,
+     "ethereum": 364,
+     "solana": 7795,
+     "tempo": 1578
+    },
+    "all": {
+     "base": 1490,
+     "ethereum": 364,
+     "solana": 7795,
+     "tempo": 1578
+    }
    },
    "velocity": {
     "7d": 1.329,
@@ -2441,6 +4105,38 @@
     "90d": 11455,
     "all": 11455
    },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 77,
+     "ethereum": 22,
+     "solana": 308,
+     "tempo": 151
+    },
+    "7d": {
+     "base": 395,
+     "ethereum": 146,
+     "solana": 2914,
+     "tempo": 697
+    },
+    "30d": {
+     "base": 1359,
+     "ethereum": 315,
+     "solana": 7868,
+     "tempo": 1504
+    },
+    "90d": {
+     "base": 1498,
+     "ethereum": 366,
+     "solana": 7953,
+     "tempo": 1638
+    },
+    "all": {
+     "base": 1498,
+     "ethereum": 366,
+     "solana": 7953,
+     "tempo": 1638
+    }
+   },
    "velocity": {
     "7d": 1.298,
     "30d": 3.097,
@@ -2483,6 +4179,38 @@
     "30d": 11138,
     "90d": 11627,
     "all": 11627
+   },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 71,
+     "ethereum": 24,
+     "solana": 295,
+     "tempo": 107
+    },
+    "7d": {
+     "base": 402,
+     "ethereum": 144,
+     "solana": 2917,
+     "tempo": 689
+    },
+    "30d": {
+     "base": 1327,
+     "ethereum": 315,
+     "solana": 8006,
+     "tempo": 1490
+    },
+    "90d": {
+     "base": 1500,
+     "ethereum": 368,
+     "solana": 8106,
+     "tempo": 1653
+    },
+    "all": {
+     "base": 1500,
+     "ethereum": 368,
+     "solana": 8106,
+     "tempo": 1653
+    }
    },
    "velocity": {
     "7d": 1.218,
@@ -2527,6 +4255,38 @@
     "90d": 12055,
     "all": 12055
    },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 127,
+     "ethereum": 57,
+     "solana": 771,
+     "tempo": 191
+    },
+    "7d": {
+     "base": 400,
+     "ethereum": 159,
+     "solana": 2993,
+     "tempo": 682
+    },
+    "30d": {
+     "base": 1313,
+     "ethereum": 334,
+     "solana": 8342,
+     "tempo": 1521
+    },
+    "90d": {
+     "base": 1518,
+     "ethereum": 387,
+     "solana": 8453,
+     "tempo": 1697
+    },
+    "all": {
+     "base": 1518,
+     "ethereum": 387,
+     "solana": 8453,
+     "tempo": 1697
+    }
+   },
    "velocity": {
     "7d": 1.322,
     "30d": 3.137,
@@ -2569,6 +4329,38 @@
     "30d": 12007,
     "90d": 12593,
     "all": 12593
+   },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 137,
+     "ethereum": 51,
+     "solana": 768,
+     "tempo": 330
+    },
+    "7d": {
+     "base": 405,
+     "ethereum": 156,
+     "solana": 3021,
+     "tempo": 804
+    },
+    "30d": {
+     "base": 1307,
+     "ethereum": 345,
+     "solana": 8643,
+     "tempo": 1712
+    },
+    "90d": {
+     "base": 1533,
+     "ethereum": 398,
+     "solana": 8767,
+     "tempo": 1895
+    },
+    "all": {
+     "base": 1533,
+     "ethereum": 398,
+     "solana": 8767,
+     "tempo": 1895
+    }
    },
    "velocity": {
     "7d": 1.457,
@@ -2613,6 +4405,38 @@
     "90d": 13084,
     "all": 13084
    },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 131,
+     "ethereum": 56,
+     "solana": 664,
+     "tempo": 333
+    },
+    "7d": {
+     "base": 409,
+     "ethereum": 148,
+     "solana": 3056,
+     "tempo": 920
+    },
+    "30d": {
+     "base": 1313,
+     "ethereum": 333,
+     "solana": 8942,
+     "tempo": 1840
+    },
+    "90d": {
+     "base": 1554,
+     "ethereum": 406,
+     "solana": 9069,
+     "tempo": 2055
+    },
+    "all": {
+     "base": 1554,
+     "ethereum": 406,
+     "solana": 9069,
+     "tempo": 2055
+    }
+   },
    "velocity": {
     "7d": 1.455,
     "30d": 3.144,
@@ -2655,6 +4479,38 @@
     "30d": 12896,
     "90d": 13626,
     "all": 13626
+   },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 202,
+     "ethereum": 66,
+     "solana": 681,
+     "tempo": 329
+    },
+    "7d": {
+     "base": 476,
+     "ethereum": 149,
+     "solana": 3082,
+     "tempo": 976
+    },
+    "30d": {
+     "base": 1372,
+     "ethereum": 354,
+     "solana": 9234,
+     "tempo": 1936
+    },
+    "90d": {
+     "base": 1651,
+     "ethereum": 429,
+     "solana": 9368,
+     "tempo": 2178
+    },
+    "all": {
+     "base": 1651,
+     "ethereum": 429,
+     "solana": 9368,
+     "tempo": 2178
+    }
    },
    "velocity": {
     "7d": 1.336,
@@ -2699,6 +4555,38 @@
     "90d": 14054,
     "all": 14054
    },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 151,
+     "ethereum": 60,
+     "solana": 645,
+     "tempo": 370
+    },
+    "7d": {
+     "base": 466,
+     "ethereum": 162,
+     "solana": 3030,
+     "tempo": 1009
+    },
+    "30d": {
+     "base": 1379,
+     "ethereum": 369,
+     "solana": 9331,
+     "tempo": 2045
+    },
+    "90d": {
+     "base": 1671,
+     "ethereum": 446,
+     "solana": 9623,
+     "tempo": 2314
+    },
+    "all": {
+     "base": 1671,
+     "ethereum": 446,
+     "solana": 9623,
+     "tempo": 2314
+    }
+   },
    "velocity": {
     "7d": 1.104,
     "30d": 3.398,
@@ -2741,6 +4629,38 @@
     "30d": 13130,
     "90d": 14300,
     "all": 14300
+   },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 81,
+     "ethereum": 26,
+     "solana": 327,
+     "tempo": 224
+    },
+    "7d": {
+     "base": 453,
+     "ethereum": 164,
+     "solana": 3040,
+     "tempo": 1025
+    },
+    "30d": {
+     "base": 1374,
+     "ethereum": 368,
+     "solana": 9307,
+     "tempo": 2081
+    },
+    "90d": {
+     "base": 1676,
+     "ethereum": 450,
+     "solana": 9786,
+     "tempo": 2388
+    },
+    "all": {
+     "base": 1676,
+     "ethereum": 450,
+     "solana": 9786,
+     "tempo": 2388
+    }
    },
    "velocity": {
     "7d": 1.084,
@@ -2785,6 +4705,38 @@
     "90d": 14563,
     "all": 14563
    },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 81,
+     "ethereum": 30,
+     "solana": 351,
+     "tempo": 240
+    },
+    "7d": {
+     "base": 455,
+     "ethereum": 166,
+     "solana": 3077,
+     "tempo": 1094
+    },
+    "30d": {
+     "base": 1368,
+     "ethereum": 360,
+     "solana": 9331,
+     "tempo": 2102
+    },
+    "90d": {
+     "base": 1688,
+     "ethereum": 453,
+     "solana": 9959,
+     "tempo": 2463
+    },
+    "all": {
+     "base": 1688,
+     "ethereum": 453,
+     "solana": 9959,
+     "tempo": 2463
+    }
+   },
    "velocity": {
     "7d": 1.09,
     "30d": 3.246,
@@ -2827,6 +4779,38 @@
     "30d": 13435,
     "90d": 15046,
     "all": 15046
+   },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 135,
+     "ethereum": 40,
+     "solana": 780,
+     "tempo": 417
+    },
+    "7d": {
+     "base": 450,
+     "ethereum": 154,
+     "solana": 3075,
+     "tempo": 1184
+    },
+    "30d": {
+     "base": 1381,
+     "ethereum": 357,
+     "solana": 9514,
+     "tempo": 2183
+    },
+    "90d": {
+     "base": 1704,
+     "ethereum": 460,
+     "solana": 10287,
+     "tempo": 2595
+    },
+    "all": {
+     "base": 1704,
+     "ethereum": 460,
+     "solana": 10287,
+     "tempo": 2595
+    }
    },
    "velocity": {
     "7d": 1.023,
@@ -2871,6 +4855,38 @@
     "90d": 16985,
     "all": 16985
    },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 130,
+     "ethereum": 54,
+     "solana": 1066,
+     "tempo": 1638
+    },
+    "7d": {
+     "base": 441,
+     "ethereum": 159,
+     "solana": 3309,
+     "tempo": 2428
+    },
+    "30d": {
+     "base": 1387,
+     "ethereum": 364,
+     "solana": 9932,
+     "tempo": 3530
+    },
+    "90d": {
+     "base": 1715,
+     "ethereum": 473,
+     "solana": 10843,
+     "tempo": 3954
+    },
+    "all": {
+     "base": 1715,
+     "ethereum": 473,
+     "solana": 10843,
+     "tempo": 3954
+    }
+   },
    "velocity": {
     "7d": 1.097,
     "30d": 3.746,
@@ -2913,6 +4929,38 @@
     "30d": 35035,
     "90d": 37036,
     "all": 37036
+   },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 114,
+     "ethereum": 44,
+     "solana": 18131,
+     "tempo": 2608
+    },
+    "7d": {
+     "base": 427,
+     "ethereum": 163,
+     "solana": 20748,
+     "tempo": 4568
+    },
+    "30d": {
+     "base": 1390,
+     "ethereum": 373,
+     "solana": 27537,
+     "tempo": 5735
+    },
+    "90d": {
+     "base": 1729,
+     "ethereum": 482,
+     "solana": 28630,
+     "tempo": 6195
+    },
+    "all": {
+     "base": 1729,
+     "ethereum": 482,
+     "solana": 28630,
+     "tempo": 6195
+    }
    },
    "velocity": {
     "7d": 1.036,
@@ -2957,6 +5005,38 @@
     "90d": 39865,
     "all": 39865
    },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 161,
+     "ethereum": 81,
+     "solana": 3783,
+     "tempo": 2840
+    },
+    "7d": {
+     "base": 395,
+     "ethereum": 175,
+     "solana": 21163,
+     "tempo": 6641
+    },
+    "30d": {
+     "base": 1351,
+     "ethereum": 402,
+     "solana": 27909,
+     "tempo": 7868
+    },
+    "90d": {
+     "base": 1751,
+     "ethereum": 514,
+     "solana": 29251,
+     "tempo": 8349
+    },
+    "all": {
+     "base": 1751,
+     "ethereum": 514,
+     "solana": 29251,
+     "tempo": 8349
+    }
+   },
    "velocity": {
     "7d": 1.099,
     "30d": 4.048,
@@ -2999,6 +5079,38 @@
     "30d": 39830,
     "90d": 42626,
     "all": 42626
+   },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 135,
+     "ethereum": 70,
+     "solana": 3550,
+     "tempo": 3044
+    },
+    "7d": {
+     "base": 381,
+     "ethereum": 176,
+     "solana": 21518,
+     "tempo": 8731
+    },
+    "30d": {
+     "base": 1128,
+     "ethereum": 419,
+     "solana": 28283,
+     "tempo": 10000
+    },
+    "90d": {
+     "base": 1772,
+     "ethereum": 534,
+     "solana": 29777,
+     "tempo": 10543
+    },
+    "all": {
+     "base": 1772,
+     "ethereum": 534,
+     "solana": 29777,
+     "tempo": 10543
+    }
    },
    "velocity": {
     "7d": 1.175,
@@ -3043,6 +5155,38 @@
     "90d": 45156,
     "all": 45156
    },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 108,
+     "ethereum": 36,
+     "solana": 2523,
+     "tempo": 2760
+    },
+    "7d": {
+     "base": 403,
+     "ethereum": 179,
+     "solana": 21669,
+     "tempo": 10902
+    },
+    "30d": {
+     "base": 1099,
+     "ethereum": 409,
+     "solana": 28412,
+     "tempo": 12197
+    },
+    "90d": {
+     "base": 1788,
+     "ethereum": 540,
+     "solana": 30058,
+     "tempo": 12770
+    },
+    "all": {
+     "base": 1788,
+     "ethereum": 540,
+     "solana": 30058,
+     "tempo": 12770
+    }
+   },
    "velocity": {
     "7d": 1.169,
     "30d": 4.125,
@@ -3085,6 +5229,38 @@
     "30d": 63544,
     "90d": 66838,
     "all": 66838
+   },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 113,
+     "ethereum": 33,
+     "solana": 2057,
+     "tempo": 21917
+    },
+    "7d": {
+     "base": 422,
+     "ethereum": 184,
+     "solana": 21704,
+     "tempo": 32310
+    },
+    "30d": {
+     "base": 1054,
+     "ethereum": 406,
+     "solana": 28492,
+     "tempo": 33592
+    },
+    "90d": {
+     "base": 1802,
+     "ethereum": 545,
+     "solana": 30272,
+     "tempo": 34219
+    },
+    "all": {
+     "base": 1802,
+     "ethereum": 545,
+     "solana": 30272,
+     "tempo": 34219
+    }
    },
    "velocity": {
     "7d": 1.353,
@@ -3129,6 +5305,38 @@
     "90d": 73675,
     "all": 73675
    },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 142,
+     "ethereum": 53,
+     "solana": 3439,
+     "tempo": 7905
+    },
+    "7d": {
+     "base": 422,
+     "ethereum": 185,
+     "solana": 21928,
+     "tempo": 38536
+    },
+    "30d": {
+     "base": 1054,
+     "ethereum": 411,
+     "solana": 28860,
+     "tempo": 39902
+    },
+    "90d": {
+     "base": 1817,
+     "ethereum": 552,
+     "solana": 30762,
+     "tempo": 40544
+    },
+    "all": {
+     "base": 1817,
+     "ethereum": 552,
+     "solana": 30762,
+     "tempo": 40544
+    }
+   },
    "velocity": {
     "7d": 1.357,
     "30d": 4.38,
@@ -3171,6 +5379,38 @@
     "30d": 73427,
     "90d": 77074,
     "all": 77074
+   },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 134,
+     "ethereum": 67,
+     "solana": 3427,
+     "tempo": 5500
+    },
+    "7d": {
+     "base": 418,
+     "ethereum": 187,
+     "solana": 22067,
+     "tempo": 40568
+    },
+    "30d": {
+     "base": 1016,
+     "ethereum": 419,
+     "solana": 29187,
+     "tempo": 42805
+    },
+    "90d": {
+     "base": 1849,
+     "ethereum": 565,
+     "solana": 31203,
+     "tempo": 43457
+    },
+    "all": {
+     "base": 1849,
+     "ethereum": 565,
+     "solana": 31203,
+     "tempo": 43457
+    }
    },
    "velocity": {
     "7d": 1.354,
@@ -3215,6 +5455,38 @@
     "90d": 81829,
     "all": 81829
    },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 151,
+     "ethereum": 51,
+     "solana": 3308,
+     "tempo": 7229
+    },
+    "7d": {
+     "base": 431,
+     "ethereum": 188,
+     "solana": 10796,
+     "tempo": 43247
+    },
+    "30d": {
+     "base": 1012,
+     "ethereum": 419,
+     "solana": 28463,
+     "tempo": 46961
+    },
+    "90d": {
+     "base": 1870,
+     "ethereum": 572,
+     "solana": 31720,
+     "tempo": 47667
+    },
+    "all": {
+     "base": 1870,
+     "ethereum": 572,
+     "solana": 31720,
+     "tempo": 47667
+    }
+   },
    "velocity": {
     "7d": 1.667,
     "30d": 5.154,
@@ -3257,6 +5529,38 @@
     "30d": 79385,
     "90d": 84604,
     "all": 84604
+   },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 163,
+     "ethereum": 70,
+     "solana": 3352,
+     "tempo": 6593
+    },
+    "7d": {
+     "base": 441,
+     "ethereum": 176,
+     "solana": 10596,
+     "tempo": 43872
+    },
+    "30d": {
+     "base": 1022,
+     "ethereum": 431,
+     "solana": 28766,
+     "tempo": 49166
+    },
+    "90d": {
+     "base": 1893,
+     "ethereum": 591,
+     "solana": 32238,
+     "tempo": 49882
+    },
+    "all": {
+     "base": 1893,
+     "ethereum": 591,
+     "solana": 32238,
+     "tempo": 49882
+    }
    },
    "velocity": {
     "7d": 1.715,
@@ -3301,6 +5605,38 @@
     "90d": 86960,
     "all": 86960
    },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 161,
+     "ethereum": 51,
+     "solana": 3498,
+     "tempo": 7105
+    },
+    "7d": {
+     "base": 456,
+     "ethereum": 167,
+     "solana": 10651,
+     "tempo": 43962
+    },
+    "30d": {
+     "base": 1033,
+     "ethereum": 440,
+     "solana": 29029,
+     "tempo": 50970
+    },
+    "90d": {
+     "base": 1921,
+     "ethereum": 606,
+     "solana": 32731,
+     "tempo": 51702
+    },
+    "all": {
+     "base": 1921,
+     "ethereum": 606,
+     "solana": 32731,
+     "tempo": 51702
+    }
+   },
    "velocity": {
     "7d": 1.744,
     "30d": 5.579,
@@ -3343,6 +5679,38 @@
     "30d": 82379,
     "90d": 88130,
     "all": 88130
+   },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 96,
+     "ethereum": 42,
+     "solana": 2748,
+     "tempo": 5460
+    },
+    "7d": {
+     "base": 444,
+     "ethereum": 174,
+     "solana": 10602,
+     "tempo": 42899
+    },
+    "30d": {
+     "base": 1021,
+     "ethereum": 445,
+     "solana": 29075,
+     "tempo": 51838
+    },
+    "90d": {
+     "base": 1929,
+     "ethereum": 614,
+     "solana": 32988,
+     "tempo": 52599
+    },
+    "all": {
+     "base": 1929,
+     "ethereum": 614,
+     "solana": 32988,
+     "tempo": 52599
+    }
    },
    "velocity": {
     "7d": 1.738,
@@ -3387,6 +5755,38 @@
     "90d": 89141,
     "all": 89141
    },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 95,
+     "ethereum": 35,
+     "solana": 2002,
+     "tempo": 3493
+    },
+    "7d": {
+     "base": 435,
+     "ethereum": 178,
+     "solana": 10601,
+     "tempo": 25469
+    },
+    "30d": {
+     "base": 1019,
+     "ethereum": 443,
+     "solana": 29011,
+     "tempo": 52587
+    },
+    "90d": {
+     "base": 1940,
+     "ethereum": 618,
+     "solana": 33190,
+     "tempo": 53393
+    },
+    "all": {
+     "base": 1940,
+     "ethereum": 618,
+     "solana": 33190,
+     "tempo": 53393
+    }
+   },
    "velocity": {
     "7d": 1.71,
     "30d": 5.567,
@@ -3429,6 +5829,38 @@
     "30d": 85283,
     "90d": 91467,
     "all": 91467
+   },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 127,
+     "ethereum": 37,
+     "solana": 3297,
+     "tempo": 5884
+    },
+    "7d": {
+     "base": 418,
+     "ethereum": 172,
+     "solana": 10735,
+     "tempo": 23936
+    },
+    "30d": {
+     "base": 1025,
+     "ethereum": 447,
+     "solana": 29477,
+     "tempo": 54334
+    },
+    "90d": {
+     "base": 1949,
+     "ethereum": 624,
+     "solana": 33739,
+     "tempo": 55155
+    },
+    "all": {
+     "base": 1949,
+     "ethereum": 624,
+     "solana": 33739,
+     "tempo": 55155
+    }
    },
    "velocity": {
     "7d": 1.82,
@@ -3473,6 +5905,38 @@
     "90d": 94095,
     "all": 94095
    },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 159,
+     "ethereum": 50,
+     "solana": 3526,
+     "tempo": 6713
+    },
+    "7d": {
+     "base": 439,
+     "ethereum": 159,
+     "solana": 10780,
+     "tempo": 24286
+    },
+    "30d": {
+     "base": 1060,
+     "ethereum": 451,
+     "solana": 29736,
+     "tempo": 56527
+    },
+    "90d": {
+     "base": 1983,
+     "ethereum": 630,
+     "solana": 34113,
+     "tempo": 57369
+    },
+    "all": {
+     "base": 1983,
+     "ethereum": 630,
+     "solana": 34113,
+     "tempo": 57369
+    }
+   },
    "velocity": {
     "7d": 1.825,
     "30d": 6.049,
@@ -3515,6 +5979,38 @@
     "30d": 89488,
     "90d": 96103,
     "all": 96103
+   },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 171,
+     "ethereum": 55,
+     "solana": 3147,
+     "tempo": 6130
+    },
+    "7d": {
+     "base": 458,
+     "ethereum": 165,
+     "solana": 10721,
+     "tempo": 24196
+    },
+    "30d": {
+     "base": 1070,
+     "ethereum": 461,
+     "solana": 29849,
+     "tempo": 58108
+    },
+    "90d": {
+     "base": 2016,
+     "ethereum": 644,
+     "solana": 34449,
+     "tempo": 58994
+    },
+    "all": {
+     "base": 2016,
+     "ethereum": 644,
+     "solana": 34449,
+     "tempo": 58994
+    }
    },
    "velocity": {
     "7d": 1.885,
@@ -3559,6 +6055,38 @@
     "90d": 97624,
     "all": 97624
    },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 131,
+     "ethereum": 31,
+     "solana": 2593,
+     "tempo": 4973
+    },
+    "7d": {
+     "base": 425,
+     "ethereum": 145,
+     "solana": 10353,
+     "tempo": 23659
+    },
+    "30d": {
+     "base": 1065,
+     "ethereum": 450,
+     "solana": 29858,
+     "tempo": 59296
+    },
+    "90d": {
+     "base": 2022,
+     "ethereum": 646,
+     "solana": 34699,
+     "tempo": 60257
+    },
+    "all": {
+     "base": 2022,
+     "ethereum": 646,
+     "solana": 34699,
+     "tempo": 60257
+    }
+   },
    "velocity": {
     "7d": 1.72,
     "30d": 6.388,
@@ -3601,6 +6129,38 @@
     "30d": 92580,
     "90d": 99811,
     "all": 99811
+   },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 139,
+     "ethereum": 54,
+     "solana": 3856,
+     "tempo": 6812
+    },
+    "7d": {
+     "base": 410,
+     "ethereum": 147,
+     "solana": 10462,
+     "tempo": 24185
+    },
+    "30d": {
+     "base": 1071,
+     "ethereum": 459,
+     "solana": 30064,
+     "tempo": 60986
+    },
+    "90d": {
+     "base": 2048,
+     "ethereum": 665,
+     "solana": 35108,
+     "tempo": 61990
+    },
+    "all": {
+     "base": 2048,
+     "ethereum": 665,
+     "solana": 35108,
+     "tempo": 61990
+    }
    },
    "velocity": {
     "7d": 1.84,
@@ -3645,6 +6205,38 @@
     "90d": 100945,
     "all": 100945
    },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 97,
+     "ethereum": 39,
+     "solana": 2363,
+     "tempo": 4262
+    },
+    "7d": {
+     "base": 414,
+     "ethereum": 143,
+     "solana": 10192,
+     "tempo": 22899
+    },
+    "30d": {
+     "base": 1061,
+     "ethereum": 449,
+     "solana": 29994,
+     "tempo": 61858
+    },
+    "90d": {
+     "base": 2057,
+     "ethereum": 670,
+     "solana": 35294,
+     "tempo": 62924
+    },
+    "all": {
+     "base": 2057,
+     "ethereum": 670,
+     "solana": 35294,
+     "tempo": 62924
+    }
+   },
    "velocity": {
     "7d": 1.847,
     "30d": 6.329,
@@ -3687,6 +6279,38 @@
     "30d": 93545,
     "90d": 101519,
     "all": 101519
+   },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 103,
+     "ethereum": 31,
+     "solana": 2028,
+     "tempo": 3224
+    },
+    "7d": {
+     "base": 417,
+     "ethereum": 143,
+     "solana": 10191,
+     "tempo": 22455
+    },
+    "30d": {
+     "base": 1037,
+     "ethereum": 441,
+     "solana": 29931,
+     "tempo": 62136
+    },
+    "90d": {
+     "base": 2064,
+     "ethereum": 673,
+     "solana": 35494,
+     "tempo": 63288
+    },
+    "all": {
+     "base": 2064,
+     "ethereum": 673,
+     "solana": 35494,
+     "tempo": 63288
+    }
    },
    "velocity": {
     "7d": 1.681,
@@ -3731,6 +6355,38 @@
     "90d": 104324,
     "all": 104324
    },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 187,
+     "ethereum": 58,
+     "solana": 3997,
+     "tempo": 9519
+    },
+    "7d": {
+     "base": 448,
+     "ethereum": 153,
+     "solana": 10537,
+     "tempo": 24939
+    },
+    "30d": {
+     "base": 1058,
+     "ethereum": 456,
+     "solana": 30290,
+     "tempo": 64384
+    },
+    "90d": {
+     "base": 2090,
+     "ethereum": 687,
+     "solana": 35961,
+     "tempo": 65586
+    },
+    "all": {
+     "base": 2090,
+     "ethereum": 687,
+     "solana": 35961,
+     "tempo": 65586
+    }
+   },
    "velocity": {
     "7d": 1.714,
     "30d": 6.193,
@@ -3773,6 +6429,38 @@
     "30d": 101746,
     "90d": 109999,
     "all": 109999
+   },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 194,
+     "ethereum": 67,
+     "solana": 4923,
+     "tempo": 11292
+    },
+    "7d": {
+     "base": 469,
+     "ethereum": 168,
+     "solana": 11172,
+     "tempo": 29119
+    },
+    "30d": {
+     "base": 1096,
+     "ethereum": 472,
+     "solana": 30752,
+     "tempo": 69426
+    },
+    "90d": {
+     "base": 2133,
+     "ethereum": 703,
+     "solana": 36528,
+     "tempo": 70635
+    },
+    "all": {
+     "base": 2133,
+     "ethereum": 703,
+     "solana": 36528,
+     "tempo": 70635
+    }
    },
    "velocity": {
     "7d": 1.658,
@@ -3817,6 +6505,38 @@
     "90d": 112832,
     "all": 112832
    },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 186,
+     "ethereum": 88,
+     "solana": 4130,
+     "tempo": 8991
+    },
+    "7d": {
+     "base": 489,
+     "ethereum": 183,
+     "solana": 11640,
+     "tempo": 30668
+    },
+    "30d": {
+     "base": 1111,
+     "ethereum": 472,
+     "solana": 30990,
+     "tempo": 71714
+    },
+    "90d": {
+     "base": 2163,
+     "ethereum": 717,
+     "solana": 36998,
+     "tempo": 72954
+    },
+    "all": {
+     "base": 2163,
+     "ethereum": 717,
+     "solana": 36998,
+     "tempo": 72954
+    }
+   },
    "velocity": {
     "7d": 1.529,
     "30d": 6.619,
@@ -3859,6 +6579,38 @@
     "30d": 106431,
     "90d": 115290,
     "all": 115290
+   },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 214,
+     "ethereum": 91,
+     "solana": 4083,
+     "tempo": 7663
+    },
+    "7d": {
+     "base": 545,
+     "ethereum": 222,
+     "solana": 12261,
+     "tempo": 31996
+    },
+    "30d": {
+     "base": 1149,
+     "ethereum": 496,
+     "solana": 31233,
+     "tempo": 73553
+    },
+    "90d": {
+     "base": 2199,
+     "ethereum": 737,
+     "solana": 37481,
+     "tempo": 74873
+    },
+    "all": {
+     "base": 2199,
+     "ethereum": 737,
+     "solana": 37481,
+     "tempo": 74873
+    }
    },
    "velocity": {
     "7d": 2.699,
@@ -3903,6 +6655,38 @@
     "90d": 117630,
     "all": 117630
    },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 314,
+     "ethereum": 76,
+     "solana": 4011,
+     "tempo": 8178
+    },
+    "7d": {
+     "base": 671,
+     "ethereum": 226,
+     "solana": 12274,
+     "tempo": 32331
+    },
+    "30d": {
+     "base": 1260,
+     "ethereum": 512,
+     "solana": 31409,
+     "tempo": 75281
+    },
+    "90d": {
+     "base": 2326,
+     "ethereum": 755,
+     "solana": 37895,
+     "tempo": 76654
+    },
+    "all": {
+     "base": 2326,
+     "ethereum": 755,
+     "solana": 37895,
+     "tempo": 76654
+    }
+   },
    "velocity": {
     "7d": 4.54,
     "30d": 10.057,
@@ -3945,6 +6729,38 @@
     "30d": 109229,
     "90d": 118786,
     "all": 118786
+   },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 112,
+     "ethereum": 57,
+     "solana": 2844,
+     "tempo": 6145
+    },
+    "7d": {
+     "base": 674,
+     "ethereum": 234,
+     "solana": 12488,
+     "tempo": 32959
+    },
+    "30d": {
+     "base": 1215,
+     "ethereum": 499,
+     "solana": 31458,
+     "tempo": 76057
+    },
+    "90d": {
+     "base": 2337,
+     "ethereum": 767,
+     "solana": 38189,
+     "tempo": 77493
+    },
+    "all": {
+     "base": 2337,
+     "ethereum": 767,
+     "solana": 38189,
+     "tempo": 77493
+    }
    },
    "velocity": {
     "7d": 4.278,
@@ -3989,6 +6805,38 @@
     "90d": 119700,
     "all": 119700
    },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 105,
+     "ethereum": 29,
+     "solana": 2140,
+     "tempo": 5516
+    },
+    "7d": {
+     "base": 679,
+     "ethereum": 235,
+     "solana": 12519,
+     "tempo": 33659
+    },
+    "30d": {
+     "base": 1207,
+     "ethereum": 487,
+     "solana": 31444,
+     "tempo": 76675
+    },
+    "90d": {
+     "base": 2349,
+     "ethereum": 769,
+     "solana": 38395,
+     "tempo": 78187
+    },
+    "all": {
+     "base": 2349,
+     "ethereum": 769,
+     "solana": 38395,
+     "tempo": 78187
+    }
+   },
    "velocity": {
     "7d": 4.059,
     "30d": 9.43,
@@ -4031,6 +6879,38 @@
     "30d": 111939,
     "90d": 121940,
     "all": 121940
+   },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 203,
+     "ethereum": 63,
+     "solana": 3568,
+     "tempo": 7503
+    },
+    "7d": {
+     "base": 677,
+     "ethereum": 242,
+     "solana": 12431,
+     "tempo": 32378
+    },
+    "30d": {
+     "base": 1232,
+     "ethereum": 505,
+     "solana": 31751,
+     "tempo": 78451
+    },
+    "90d": {
+     "base": 2371,
+     "ethereum": 790,
+     "solana": 38790,
+     "tempo": 79989
+    },
+    "all": {
+     "base": 2371,
+     "ethereum": 790,
+     "solana": 38790,
+     "tempo": 79989
+    }
    },
    "velocity": {
     "7d": 3.877,
@@ -4075,6 +6955,38 @@
     "90d": 123826,
     "all": 123826
    },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 181,
+     "ethereum": 61,
+     "solana": 3340,
+     "tempo": 7353
+    },
+    "7d": {
+     "base": 652,
+     "ethereum": 245,
+     "solana": 11799,
+     "tempo": 29859
+    },
+    "30d": {
+     "base": 1249,
+     "ethereum": 520,
+     "solana": 31964,
+     "tempo": 79918
+    },
+    "90d": {
+     "base": 2393,
+     "ethereum": 804,
+     "solana": 39158,
+     "tempo": 81471
+    },
+    "all": {
+     "base": 2393,
+     "ethereum": 804,
+     "solana": 39158,
+     "tempo": 81471
+    }
+   },
    "velocity": {
     "7d": 3.551,
     "30d": 9.476,
@@ -4117,6 +7029,38 @@
     "30d": 115150,
     "90d": 125606,
     "all": 125609
+   },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 171,
+     "ethereum": 62,
+     "solana": 3474,
+     "tempo": 8089
+    },
+    "7d": {
+     "base": 630,
+     "ethereum": 238,
+     "solana": 11442,
+     "tempo": 29302
+    },
+    "30d": {
+     "base": 1256,
+     "ethereum": 530,
+     "solana": 32000,
+     "tempo": 81364
+    },
+    "90d": {
+     "base": 2413,
+     "ethereum": 820,
+     "solana": 39420,
+     "tempo": 82953
+    },
+    "all": {
+     "base": 2415,
+     "ethereum": 820,
+     "solana": 39420,
+     "tempo": 82954
+    }
    },
    "velocity": {
     "7d": 3.375,
@@ -4161,6 +7105,38 @@
     "90d": 127282,
     "all": 127286
    },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 183,
+     "ethereum": 107,
+     "solana": 3404,
+     "tempo": 8123
+    },
+    "7d": {
+     "base": 625,
+     "ethereum": 245,
+     "solana": 11112,
+     "tempo": 28998
+    },
+    "30d": {
+     "base": 1261,
+     "ethereum": 552,
+     "solana": 31947,
+     "tempo": 82319
+    },
+    "90d": {
+     "base": 2438,
+     "ethereum": 853,
+     "solana": 39604,
+     "tempo": 84387
+    },
+    "all": {
+     "base": 2440,
+     "ethereum": 854,
+     "solana": 39604,
+     "tempo": 84388
+    }
+   },
    "velocity": {
     "7d": 2.62,
     "30d": 9.394,
@@ -4203,6 +7179,38 @@
     "30d": 108301,
     "90d": 128764,
     "all": 128768
+   },
+   "active_wallets_by_chain": {
+    "1d": {
+     "base": 163,
+     "ethereum": 53,
+     "solana": 3419,
+     "tempo": 7100
+    },
+    "7d": {
+     "base": 501,
+     "ethereum": 230,
+     "solana": 10699,
+     "tempo": 28435
+    },
+    "30d": {
+     "base": 1270,
+     "ethereum": 560,
+     "solana": 23732,
+     "tempo": 82739
+    },
+    "90d": {
+     "base": 2460,
+     "ethereum": 869,
+     "solana": 39771,
+     "tempo": 85664
+    },
+    "all": {
+     "base": 2462,
+     "ethereum": 870,
+     "solana": 39771,
+     "tempo": 85665
+    }
    },
    "velocity": {
     "7d": 1.134,
