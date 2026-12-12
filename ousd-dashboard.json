@@ -1,0 +1,3199 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-12T01:42:41Z",
+ "data_through": "2026-12-10",
+ "units": {
+  "amounts": "OUSD (1 OUSD = 1 USD)",
+  "dates": "UTC calendar days"
+ },
+ "chains": [
+  "base",
+  "ethereum",
+  "solana",
+  "tempo"
+ ],
+ "headline": {
+  "total_ousd": 1500413873.8,
+  "total_ousd_by_chain": {
+   "base": 302163526.18,
+   "ethereum": 268309593.39,
+   "solana": 211297129.02,
+   "tempo": 718643625.21
+  },
+  "active_wallets_30d": 116079,
+  "active_wallets_7d": 40980,
+  "total_volume_settled": 16170480897.65,
+  "velocity_7d": 2.607
+ },
+ "daily": [
+  {
+   "date": "2026-09-09",
+   "supply": {
+    "base": 10078.76,
+    "ethereum": 10292.2,
+    "solana": 10115.18,
+    "tempo": 10387.02
+   },
+   "supply_total": 40873.16,
+   "volume": {
+    "base": 0.0,
+    "ethereum": 0.0,
+    "solana": 0.0,
+    "tempo": 0.0
+   },
+   "cumulative_volume": {
+    "base": 0.0,
+    "ethereum": 0.0,
+    "solana": 0.0,
+    "tempo": 0.0
+   },
+   "cumulative_volume_total": 0.0,
+   "transfers": {
+    "base": 0,
+    "ethereum": 0,
+    "solana": 0,
+    "tempo": 0
+   },
+   "transfers_total": 0,
+   "active_wallets_1d": 0,
+   "active_wallets_7d": 0,
+   "active_wallets_30d": 0,
+   "velocity_7d": null
+  },
+  {
+   "date": "2026-09-10",
+   "supply": {
+    "base": 10090.06,
+    "ethereum": 10292.2,
+    "solana": 10125.18,
+    "tempo": 10397.02
+   },
+   "supply_total": 40904.46,
+   "volume": {
+    "base": 31.7,
+    "ethereum": 25.0,
+    "solana": 20.0,
+    "tempo": 24.0
+   },
+   "cumulative_volume": {
+    "base": 31.7,
+    "ethereum": 25.0,
+    "solana": 20.0,
+    "tempo": 24.0
+   },
+   "cumulative_volume_total": 100.7,
+   "transfers": {
+    "base": 11,
+    "ethereum": 6,
+    "solana": 2,
+    "tempo": 5
+   },
+   "transfers_total": 24,
+   "active_wallets_1d": 24,
+   "active_wallets_7d": 24,
+   "active_wallets_30d": 24,
+   "velocity_7d": null
+  },
+  {
+   "date": "2026-09-11",
+   "supply": {
+    "base": 10090.06,
+    "ethereum": 10292.2,
+    "solana": 10125.18,
+    "tempo": 10398.02
+   },
+   "supply_total": 40905.46,
+   "volume": {
+    "base": 0.0,
+    "ethereum": 2.0,
+    "solana": 1.0,
+    "tempo": 3.0
+   },
+   "cumulative_volume": {
+    "base": 31.7,
+    "ethereum": 27.0,
+    "solana": 21.0,
+    "tempo": 27.0
+   },
+   "cumulative_volume_total": 106.7,
+   "transfers": {
+    "base": 0,
+    "ethereum": 2,
+    "solana": 1,
+    "tempo": 3
+   },
+   "transfers_total": 6,
+   "active_wallets_1d": 9,
+   "active_wallets_7d": 29,
+   "active_wallets_30d": 29,
+   "velocity_7d": null
+  },
+  {
+   "date": "2026-09-12",
+   "supply": {
+    "base": 10090.06,
+    "ethereum": 10292.2,
+    "solana": 10125.18,
+    "tempo": 10398.02
+   },
+   "supply_total": 40905.46,
+   "volume": {
+    "base": 0.0,
+    "ethereum": 0.0,
+    "solana": 0.0,
+    "tempo": 0.0
+   },
+   "cumulative_volume": {
+    "base": 31.7,
+    "ethereum": 27.0,
+    "solana": 21.0,
+    "tempo": 27.0
+   },
+   "cumulative_volume_total": 106.7,
+   "transfers": {
+    "base": 0,
+    "ethereum": 0,
+    "solana": 0,
+    "tempo": 0
+   },
+   "transfers_total": 0,
+   "active_wallets_1d": 0,
+   "active_wallets_7d": 0,
+   "active_wallets_30d": 0,
+   "velocity_7d": null
+  },
+  {
+   "date": "2026-09-13",
+   "supply": {
+    "base": 10090.06,
+    "ethereum": 10292.2,
+    "solana": 10125.18,
+    "tempo": 10398.02
+   },
+   "supply_total": 40905.46,
+   "volume": {
+    "base": 0.0,
+    "ethereum": 0.0,
+    "solana": 0.0,
+    "tempo": 0.0
+   },
+   "cumulative_volume": {
+    "base": 31.7,
+    "ethereum": 27.0,
+    "solana": 21.0,
+    "tempo": 27.0
+   },
+   "cumulative_volume_total": 106.7,
+   "transfers": {
+    "base": 0,
+    "ethereum": 0,
+    "solana": 0,
+    "tempo": 0
+   },
+   "transfers_total": 0,
+   "active_wallets_1d": 0,
+   "active_wallets_7d": 0,
+   "active_wallets_30d": 0,
+   "velocity_7d": null
+  },
+  {
+   "date": "2026-09-14",
+   "supply": {
+    "base": 10090.06,
+    "ethereum": 10751.2,
+    "solana": 10125.18,
+    "tempo": 10403.44
+   },
+   "supply_total": 41369.88,
+   "volume": {
+    "base": 8.4,
+    "ethereum": 933.69,
+    "solana": 9.0,
+    "tempo": 10.96
+   },
+   "cumulative_volume": {
+    "base": 40.1,
+    "ethereum": 960.69,
+    "solana": 30.0,
+    "tempo": 37.96
+   },
+   "cumulative_volume_total": 1068.75,
+   "transfers": {
+    "base": 7,
+    "ethereum": 7,
+    "solana": 7,
+    "tempo": 8
+   },
+   "transfers_total": 29,
+   "active_wallets_1d": 33,
+   "active_wallets_7d": 48,
+   "active_wallets_30d": 48,
+   "velocity_7d": null
+  },
+  {
+   "date": "2026-09-15",
+   "supply": {
+    "base": 10090.06,
+    "ethereum": 10751.2,
+    "solana": 10125.18,
+    "tempo": 10424.54
+   },
+   "supply_total": 41390.98,
+   "volume": {
+    "base": 2.0,
+    "ethereum": 1.04,
+    "solana": 0.0,
+    "tempo": 62.52
+   },
+   "cumulative_volume": {
+    "base": 42.1,
+    "ethereum": 961.73,
+    "solana": 30.0,
+    "tempo": 100.48
+   },
+   "cumulative_volume_total": 1134.31,
+   "transfers": {
+    "base": 2,
+    "ethereum": 1,
+    "solana": 0,
+    "tempo": 10
+   },
+   "transfers_total": 13,
+   "active_wallets_1d": 11,
+   "active_wallets_7d": 52,
+   "active_wallets_30d": 52,
+   "velocity_7d": 0.027
+  },
+  {
+   "date": "2026-09-16",
+   "supply": {
+    "base": 10090.06,
+    "ethereum": 10751.2,
+    "solana": 10125.18,
+    "tempo": 10424.54
+   },
+   "supply_total": 41390.98,
+   "volume": {
+    "base": 0.0,
+    "ethereum": 0.0,
+    "solana": 2.0,
+    "tempo": 0.9
+   },
+   "cumulative_volume": {
+    "base": 42.1,
+    "ethereum": 961.73,
+    "solana": 32.0,
+    "tempo": 101.38
+   },
+   "cumulative_volume_total": 1137.21,
+   "transfers": {
+    "base": 0,
+    "ethereum": 1,
+    "solana": 2,
+    "tempo": 2
+   },
+   "transfers_total": 5,
+   "active_wallets_1d": 7,
+   "active_wallets_7d": 54,
+   "active_wallets_30d": 54,
+   "velocity_7d": 0.027
+  },
+  {
+   "date": "2026-09-17",
+   "supply": {
+    "base": 10091.07,
+    "ethereum": 10761.2,
+    "solana": 10136.18,
+    "tempo": 10496.88
+   },
+   "supply_total": 41485.33,
+   "volume": {
+    "base": 10.01,
+    "ethereum": 30.0,
+    "solana": 27.0,
+    "tempo": 143.71
+   },
+   "cumulative_volume": {
+    "base": 52.11,
+    "ethereum": 991.73,
+    "solana": 59.0,
+    "tempo": 245.09
+   },
+   "cumulative_volume_total": 1347.93,
+   "transfers": {
+    "base": 4,
+    "ethereum": 4,
+    "solana": 5,
+    "tempo": 68
+   },
+   "transfers_total": 81,
+   "active_wallets_1d": 26,
+   "active_wallets_7d": 56,
+   "active_wallets_30d": 67,
+   "velocity_7d": 0.03
+  },
+  {
+   "date": "2026-09-18",
+   "supply": {
+    "base": 10094.07,
+    "ethereum": 10761.2,
+    "solana": 10136.18,
+    "tempo": 10526.05
+   },
+   "supply_total": 41517.5,
+   "volume": {
+    "base": 6.5,
+    "ethereum": 4.45,
+    "solana": 4.51,
+    "tempo": 40.56
+   },
+   "cumulative_volume": {
+    "base": 58.61,
+    "ethereum": 996.18,
+    "solana": 63.51,
+    "tempo": 285.65
+   },
+   "cumulative_volume_total": 1403.95,
+   "transfers": {
+    "base": 3,
+    "ethereum": 4,
+    "solana": 3,
+    "tempo": 33
+   },
+   "transfers_total": 43,
+   "active_wallets_1d": 26,
+   "active_wallets_7d": 64,
+   "active_wallets_30d": 78,
+   "velocity_7d": 0.031
+  },
+  {
+   "date": "2026-09-19",
+   "supply": {
+    "base": 10094.07,
+    "ethereum": 10761.2,
+    "solana": 10136.18,
+    "tempo": 10526.05
+   },
+   "supply_total": 41517.5,
+   "volume": {
+    "base": 0.0,
+    "ethereum": 0.0,
+    "solana": 0.0,
+    "tempo": 0.0
+   },
+   "cumulative_volume": {
+    "base": 58.61,
+    "ethereum": 996.18,
+    "solana": 63.51,
+    "tempo": 285.65
+   },
+   "cumulative_volume_total": 1403.95,
+   "transfers": {
+    "base": 0,
+    "ethereum": 0,
+    "solana": 0,
+    "tempo": 0
+   },
+   "transfers_total": 0,
+   "active_wallets_1d": 0,
+   "active_wallets_7d": 0,
+   "active_wallets_30d": 0,
+   "velocity_7d": 0.031
+  },
+  {
+   "date": "2026-09-20",
+   "supply": {
+    "base": 10094.07,
+    "ethereum": 10761.2,
+    "solana": 10136.18,
+    "tempo": 10526.05
+   },
+   "supply_total": 41517.5,
+   "volume": {
+    "base": 0.0,
+    "ethereum": 0.0,
+    "solana": 0.0,
+    "tempo": 0.0
+   },
+   "cumulative_volume": {
+    "base": 58.61,
+    "ethereum": 996.18,
+    "solana": 63.51,
+    "tempo": 285.65
+   },
+   "cumulative_volume_total": 1403.95,
+   "transfers": {
+    "base": 0,
+    "ethereum": 0,
+    "solana": 0,
+    "tempo": 0
+   },
+   "transfers_total": 0,
+   "active_wallets_1d": 0,
+   "active_wallets_7d": 0,
+   "active_wallets_30d": 0,
+   "velocity_7d": 0.031
+  },
+  {
+   "date": "2026-09-21",
+   "supply": {
+    "base": 10095.17,
+    "ethereum": 10763.2,
+    "solana": 10138.08,
+    "tempo": 11560.06
+   },
+   "supply_total": 42556.51,
+   "volume": {
+    "base": 12.94,
+    "ethereum": 4.0,
+    "solana": 11.4,
+    "tempo": 1073.36
+   },
+   "cumulative_volume": {
+    "base": 71.55,
+    "ethereum": 1000.18,
+    "solana": 74.91,
+    "tempo": 1359.01
+   },
+   "cumulative_volume_total": 2505.65,
+   "transfers": {
+    "base": 7,
+    "ethereum": 3,
+    "solana": 9,
+    "tempo": 36
+   },
+   "transfers_total": 55,
+   "active_wallets_1d": 37,
+   "active_wallets_7d": 68,
+   "active_wallets_30d": 93,
+   "velocity_7d": 0.034
+  },
+  {
+   "date": "2026-09-22",
+   "supply": {
+    "base": 10094.07,
+    "ethereum": 10914.2,
+    "solana": 10285.08,
+    "tempo": 11738.84
+   },
+   "supply_total": 43032.19,
+   "volume": {
+    "base": 10.5,
+    "ethereum": 159.99,
+    "solana": 152.0,
+    "tempo": 257.57
+   },
+   "cumulative_volume": {
+    "base": 82.05,
+    "ethereum": 1160.17,
+    "solana": 226.91,
+    "tempo": 1616.58
+   },
+   "cumulative_volume_total": 3085.71,
+   "transfers": {
+    "base": 7,
+    "ethereum": 3,
+    "solana": 6,
+    "tempo": 63
+   },
+   "transfers_total": 79,
+   "active_wallets_1d": 34,
+   "active_wallets_7d": 82,
+   "active_wallets_30d": 103,
+   "velocity_7d": 0.045
+  },
+  {
+   "date": "2026-09-23",
+   "supply": {
+    "base": 10000101.14,
+    "ethereum": 10001213.2,
+    "solana": 10000292.5,
+    "tempo": 10004406.25
+   },
+   "supply_total": 40006013.09,
+   "volume": {
+    "base": 124.07,
+    "ethereum": 525.61,
+    "solana": 50.42,
+    "tempo": 3307.28
+   },
+   "cumulative_volume": {
+    "base": 206.12,
+    "ethereum": 1685.78,
+    "solana": 277.33,
+    "tempo": 4923.86
+   },
+   "cumulative_volume_total": 7093.09,
+   "transfers": {
+    "base": 27,
+    "ethereum": 31,
+    "solana": 14,
+    "tempo": 57
+   },
+   "transfers_total": 129,
+   "active_wallets_1d": 53,
+   "active_wallets_7d": 107,
+   "active_wallets_30d": 131,
+   "velocity_7d": 0.0
+  },
+  {
+   "date": "2026-09-24",
+   "supply": {
+    "base": 10000142.32,
+    "ethereum": 10001289.89,
+    "solana": 10000318.5,
+    "tempo": 10004830.65
+   },
+   "supply_total": 40006581.36,
+   "volume": {
+    "base": 325.88,
+    "ethereum": 901.89,
+    "solana": 86.15,
+    "tempo": 2913.25
+   },
+   "cumulative_volume": {
+    "base": 532.0,
+    "ethereum": 2587.67,
+    "solana": 363.48,
+    "tempo": 7837.11
+   },
+   "cumulative_volume_total": 11320.26,
+   "transfers": {
+    "base": 41,
+    "ethereum": 27,
+    "solana": 7,
+    "tempo": 169
+   },
+   "transfers_total": 244,
+   "active_wallets_1d": 69,
+   "active_wallets_7d": 131,
+   "active_wallets_30d": 164,
+   "velocity_7d": 0.0
+  },
+  {
+   "date": "2026-09-25",
+   "supply": {
+    "base": 10000295.32,
+    "ethereum": 10002480.0,
+    "solana": 10000633.5,
+    "tempo": 10004890.89
+   },
+   "supply_total": 40008299.71,
+   "volume": {
+    "base": 1203.0,
+    "ethereum": 3605.97,
+    "solana": 315.0,
+    "tempo": 102.65
+   },
+   "cumulative_volume": {
+    "base": 1735.0,
+    "ethereum": 6193.64,
+    "solana": 678.48,
+    "tempo": 7939.76
+   },
+   "cumulative_volume_total": 16546.89,
+   "transfers": {
+    "base": 9,
+    "ethereum": 21,
+    "solana": 3,
+    "tempo": 52
+   },
+   "transfers_total": 85,
+   "active_wallets_1d": 52,
+   "active_wallets_7d": 138,
+   "active_wallets_30d": 177,
+   "velocity_7d": 0.0
+  },
+  {
+   "date": "2026-09-26",
+   "supply": {
+    "base": 10000295.32,
+    "ethereum": 10002475.0,
+    "solana": 10000643.5,
+    "tempo": 10004890.89
+   },
+   "supply_total": 40008304.71,
+   "volume": {
+    "base": 0.0,
+    "ethereum": 830.0,
+    "solana": 560.0,
+    "tempo": 11.02
+   },
+   "cumulative_volume": {
+    "base": 1735.0,
+    "ethereum": 7023.64,
+    "solana": 1238.48,
+    "tempo": 7950.79
+   },
+   "cumulative_volume_total": 17947.91,
+   "transfers": {
+    "base": 0,
+    "ethereum": 7,
+    "solana": 5,
+    "tempo": 7
+   },
+   "transfers_total": 19,
+   "active_wallets_1d": 19,
+   "active_wallets_7d": 144,
+   "active_wallets_30d": 183,
+   "velocity_7d": 0.0
+  },
+  {
+   "date": "2026-09-27",
+   "supply": {
+    "base": 10000295.32,
+    "ethereum": 10002475.0,
+    "solana": 10000643.5,
+    "tempo": 10004890.89
+   },
+   "supply_total": 40008304.71,
+   "volume": {
+    "base": 0.0,
+    "ethereum": 0.0,
+    "solana": 0.0,
+    "tempo": 0.0
+   },
+   "cumulative_volume": {
+    "base": 1735.0,
+    "ethereum": 7023.64,
+    "solana": 1238.48,
+    "tempo": 7950.79
+   },
+   "cumulative_volume_total": 17947.91,
+   "transfers": {
+    "base": 0,
+    "ethereum": 0,
+    "solana": 0,
+    "tempo": 0
+   },
+   "transfers_total": 0,
+   "active_wallets_1d": 0,
+   "active_wallets_7d": 0,
+   "active_wallets_30d": 0,
+   "velocity_7d": 0.0
+  },
+  {
+   "date": "2026-09-28",
+   "supply": {
+    "base": 10000495.12,
+    "ethereum": 10002686.0,
+    "solana": 10000831.5,
+    "tempo": 10005152.88
+   },
+   "supply_total": 40009165.5,
+   "volume": {
+    "base": 548.92,
+    "ethereum": 2995.32,
+    "solana": 526.2,
+    "tempo": 529.13
+   },
+   "cumulative_volume": {
+    "base": 2283.92,
+    "ethereum": 10018.96,
+    "solana": 1764.68,
+    "tempo": 8479.92
+   },
+   "cumulative_volume_total": 22547.48,
+   "transfers": {
+    "base": 15,
+    "ethereum": 22,
+    "solana": 11,
+    "tempo": 236
+   },
+   "transfers_total": 284,
+   "active_wallets_1d": 60,
+   "active_wallets_7d": 156,
+   "active_wallets_30d": 208,
+   "velocity_7d": 0.001
+  },
+  {
+   "date": "2026-09-29",
+   "supply": {
+    "base": 10000560.32,
+    "ethereum": 10002686.0,
+    "solana": 10000914.5,
+    "tempo": 424455525.91
+   },
+   "supply_total": 454459686.73,
+   "volume": {
+    "base": 1377.12,
+    "ethereum": 2410.2,
+    "solana": 1320.52,
+    "tempo": 499763642.99
+   },
+   "cumulative_volume": {
+    "base": 3661.04,
+    "ethereum": 12429.16,
+    "solana": 3085.2,
+    "tempo": 499772122.91
+   },
+   "cumulative_volume_total": 499791298.31,
+   "transfers": {
+    "base": 36,
+    "ethereum": 12,
+    "solana": 26,
+    "tempo": 174
+   },
+   "transfers_total": 248,
+   "active_wallets_1d": 92,
+   "active_wallets_7d": 188,
+   "active_wallets_30d": 245,
+   "velocity_7d": 1.1
+  },
+  {
+   "date": "2026-09-30",
+   "supply": {
+    "base": 15000528.32,
+    "ethereum": 10239757.8,
+    "solana": 18010955.4,
+    "tempo": 447373925.36
+   },
+   "supply_total": 490625166.88,
+   "volume": {
+    "base": 12842379.18,
+    "ethereum": 240602.8,
+    "solana": 19564487.68,
+    "tempo": 79109985.5
+   },
+   "cumulative_volume": {
+    "base": 12846040.22,
+    "ethereum": 253031.96,
+    "solana": 19567572.88,
+    "tempo": 578882108.41
+   },
+   "cumulative_volume_total": 611548753.47,
+   "transfers": {
+    "base": 3001,
+    "ethereum": 56,
+    "solana": 71,
+    "tempo": 1027
+   },
+   "transfers_total": 4155,
+   "active_wallets_1d": 264,
+   "active_wallets_7d": 379,
+   "active_wallets_30d": 452,
+   "velocity_7d": 1.246
+  },
+  {
+   "date": "2026-10-01",
+   "supply": {
+    "base": 65011133.42,
+    "ethereum": 60279742.29,
+    "solana": 68011079.68,
+    "tempo": 475197623.91
+   },
+   "supply_total": 668499579.3,
+   "volume": {
+    "base": 242901388.83,
+    "ethereum": 150070097.09,
+    "solana": 216151910.19,
+    "tempo": 531908734.89
+   },
+   "cumulative_volume": {
+    "base": 255747429.05,
+    "ethereum": 150323129.05,
+    "solana": 235719483.07,
+    "tempo": 1110790843.3
+   },
+   "cumulative_volume_total": 1752580884.47,
+   "transfers": {
+    "base": 2554,
+    "ethereum": 44,
+    "solana": 144,
+    "tempo": 2930
+   },
+   "transfers_total": 5672,
+   "active_wallets_1d": 366,
+   "active_wallets_7d": 599,
+   "active_wallets_30d": 690,
+   "velocity_7d": 2.622
+  },
+  {
+   "date": "2026-10-02",
+   "supply": {
+    "base": 65021339.05,
+    "ethereum": 60383426.01,
+    "solana": 68011081.72,
+    "tempo": 471798450.44
+   },
+   "supply_total": 665214297.22,
+   "volume": {
+    "base": 26209.37,
+    "ethereum": 24994338.58,
+    "solana": 17631025.98,
+    "tempo": 72973065.81
+   },
+   "cumulative_volume": {
+    "base": 255773638.41,
+    "ethereum": 175317467.63,
+    "solana": 253350509.05,
+    "tempo": 1183763909.11
+   },
+   "cumulative_volume_total": 1868205524.2,
+   "transfers": {
+    "base": 764,
+    "ethereum": 42,
+    "solana": 33,
+    "tempo": 2171
+   },
+   "transfers_total": 3010,
+   "active_wallets_1d": 214,
+   "active_wallets_7d": 688,
+   "active_wallets_30d": 797,
+   "velocity_7d": 2.808
+  },
+  {
+   "date": "2026-10-03",
+   "supply": {
+    "base": 65020837.69,
+    "ethereum": 60445406.43,
+    "solana": 68011081.72,
+    "tempo": 472797399.55
+   },
+   "supply_total": 666274725.39,
+   "volume": {
+    "base": 6578.15,
+    "ethereum": 62104.22,
+    "solana": 173912.34,
+    "tempo": 2022920.47
+   },
+   "cumulative_volume": {
+    "base": 255780216.57,
+    "ethereum": 175379571.85,
+    "solana": 253524421.39,
+    "tempo": 1185786829.58
+   },
+   "cumulative_volume_total": 1870471039.39,
+   "transfers": {
+    "base": 471,
+    "ethereum": 13,
+    "solana": 29,
+    "tempo": 1747
+   },
+   "transfers_total": 2260,
+   "active_wallets_1d": 144,
+   "active_wallets_7d": 740,
+   "active_wallets_30d": 851,
+   "velocity_7d": 2.807
+  },
+  {
+   "date": "2026-10-04",
+   "supply": {
+    "base": 65020838.69,
+    "ethereum": 60445411.43,
+    "solana": 68011086.72,
+    "tempo": 472797891.6
+   },
+   "supply_total": 666275228.44,
+   "volume": {
+    "base": 13844.65,
+    "ethereum": 26.0,
+    "solana": 5994.45,
+    "tempo": 3692.07
+   },
+   "cumulative_volume": {
+    "base": 255794061.21,
+    "ethereum": 175379597.85,
+    "solana": 253530415.84,
+    "tempo": 1185790521.65
+   },
+   "cumulative_volume_total": 1870494596.55,
+   "transfers": {
+    "base": 202,
+    "ethereum": 2,
+    "solana": 50,
+    "tempo": 1252
+   },
+   "transfers_total": 1506,
+   "active_wallets_1d": 105,
+   "active_wallets_7d": 788,
+   "active_wallets_30d": 899,
+   "velocity_7d": 2.807
+  },
+  {
+   "date": "2026-10-05",
+   "supply": {
+    "base": 65020974.91,
+    "ethereum": 90491972.76,
+    "solana": 69511184.41,
+    "tempo": 473799685.56
+   },
+   "supply_total": 698823817.64,
+   "volume": {
+    "base": 4285.5,
+    "ethereum": 367047992.32,
+    "solana": 1527418.41,
+    "tempo": 7025705.66
+   },
+   "cumulative_volume": {
+    "base": 255798346.71,
+    "ethereum": 542427590.17,
+    "solana": 255057834.25,
+    "tempo": 1192816227.31
+   },
+   "cumulative_volume_total": 2246099998.45,
+   "transfers": {
+    "base": 187,
+    "ethereum": 78,
+    "solana": 17,
+    "tempo": 2750
+   },
+   "transfers_total": 3032,
+   "active_wallets_1d": 181,
+   "active_wallets_7d": 860,
+   "active_wallets_30d": 979,
+   "velocity_7d": 3.214
+  },
+  {
+   "date": "2026-10-06",
+   "supply": {
+    "base": 65637491.73,
+    "ethereum": 100605886.3,
+    "solana": 69511215.77,
+    "tempo": 485900320.57
+   },
+   "supply_total": 721654914.37,
+   "volume": {
+    "base": 1028086.93,
+    "ethereum": 10124461.19,
+    "solana": 38021.68,
+    "tempo": 28877751.26
+   },
+   "cumulative_volume": {
+    "base": 256826433.64,
+    "ethereum": 552552051.36,
+    "solana": 255095855.93,
+    "tempo": 1221693978.57
+   },
+   "cumulative_volume_total": 2286168319.51,
+   "transfers": {
+    "base": 253,
+    "ethereum": 34,
+    "solana": 30,
+    "tempo": 2817
+   },
+   "transfers_total": 3134,
+   "active_wallets_1d": 212,
+   "active_wallets_7d": 928,
+   "active_wallets_30d": 1075,
+   "velocity_7d": 2.475
+  },
+  {
+   "date": "2026-10-07",
+   "supply": {
+    "base": 66326088.6,
+    "ethereum": 100639951.93,
+    "solana": 69561921.44,
+    "tempo": 492900805.44
+   },
+   "supply_total": 729428767.41,
+   "volume": {
+    "base": 1120465.66,
+    "ethereum": 544345.99,
+    "solana": 4941558.61,
+    "tempo": 31064356.37
+   },
+   "cumulative_volume": {
+    "base": 257946899.3,
+    "ethereum": 553096397.35,
+    "solana": 260037414.54,
+    "tempo": 1252758334.94
+   },
+   "cumulative_volume_total": 2323839046.13,
+   "transfers": {
+    "base": 4341,
+    "ethereum": 2464,
+    "solana": 1551,
+    "tempo": 6909
+   },
+   "transfers_total": 15265,
+   "active_wallets_1d": 419,
+   "active_wallets_7d": 1095,
+   "active_wallets_30d": 1378,
+   "velocity_7d": 2.347
+  },
+  {
+   "date": "2026-10-08",
+   "supply": {
+    "base": 85099161.49,
+    "ethereum": 123551234.05,
+    "solana": 69599272.19,
+    "tempo": 511400989.58
+   },
+   "supply_total": 789650657.31,
+   "volume": {
+    "base": 19346973.66,
+    "ethereum": 23980924.48,
+    "solana": 375884.34,
+    "tempo": 85065798.69
+   },
+   "cumulative_volume": {
+    "base": 277293872.96,
+    "ethereum": 577077321.83,
+    "solana": 260413298.88,
+    "tempo": 1337824133.62
+   },
+   "cumulative_volume_total": 2452608627.29,
+   "transfers": {
+    "base": 4343,
+    "ethereum": 5882,
+    "solana": 1804,
+    "tempo": 10449
+   },
+   "transfers_total": 22478,
+   "active_wallets_1d": 462,
+   "active_wallets_7d": 1196,
+   "active_wallets_30d": 1692,
+   "velocity_7d": 0.887
+  },
+  {
+   "date": "2026-10-09",
+   "supply": {
+    "base": 84844727.17,
+    "ethereum": 123647235.43,
+    "solana": 69630242.5,
+    "tempo": 510901108.96
+   },
+   "supply_total": 789023314.06,
+   "volume": {
+    "base": 3269373.07,
+    "ethereum": 1028429.37,
+    "solana": 887849.63,
+    "tempo": 3204722.75
+   },
+   "cumulative_volume": {
+    "base": 280563246.02,
+    "ethereum": 578105751.2,
+    "solana": 261301148.51,
+    "tempo": 1341028856.38
+   },
+   "cumulative_volume_total": 2460999002.11,
+   "transfers": {
+    "base": 2347,
+    "ethereum": 1994,
+    "solana": 1343,
+    "tempo": 8754
+   },
+   "transfers_total": 14438,
+   "active_wallets_1d": 490,
+   "active_wallets_7d": 1440,
+   "active_wallets_30d": 2015,
+   "velocity_7d": 0.751
+  },
+  {
+   "date": "2026-10-10",
+   "supply": {
+    "base": 84834727.17,
+    "ethereum": 123767235.43,
+    "solana": 69735242.5,
+    "tempo": 510895645.96
+   },
+   "supply_total": 789232851.06,
+   "volume": {
+    "base": 354302.32,
+    "ethereum": 275196.06,
+    "solana": 372207.16,
+    "tempo": 18529957.3
+   },
+   "cumulative_volume": {
+    "base": 280917548.34,
+    "ethereum": 578380947.26,
+    "solana": 261673355.67,
+    "tempo": 1359558813.67
+   },
+   "cumulative_volume_total": 2480530664.95,
+   "transfers": {
+    "base": 2178,
+    "ethereum": 1630,
+    "solana": 1583,
+    "tempo": 5437
+   },
+   "transfers_total": 10828,
+   "active_wallets_1d": 399,
+   "active_wallets_7d": 1616,
+   "active_wallets_30d": 2253,
+   "velocity_7d": 0.773
+  },
+  {
+   "date": "2026-10-11",
+   "supply": {
+    "base": 84834727.17,
+    "ethereum": 123767235.43,
+    "solana": 69798300.5,
+    "tempo": 510895650.96
+   },
+   "supply_total": 789295914.06,
+   "volume": {
+    "base": 213541.58,
+    "ethereum": 551106.41,
+    "solana": 251617.75,
+    "tempo": 2168.13
+   },
+   "cumulative_volume": {
+    "base": 281131089.93,
+    "ethereum": 578932053.67,
+    "solana": 261924973.42,
+    "tempo": 1359560981.8
+   },
+   "cumulative_volume_total": 2481549098.82,
+   "transfers": {
+    "base": 2481,
+    "ethereum": 2205,
+    "solana": 1686,
+    "tempo": 3747
+   },
+   "transfers_total": 10119,
+   "active_wallets_1d": 314,
+   "active_wallets_7d": 1757,
+   "active_wallets_30d": 2446,
+   "velocity_7d": 0.774
+  },
+  {
+   "date": "2026-10-12",
+   "supply": {
+    "base": 84813675.62,
+    "ethereum": 122751197.31,
+    "solana": 70352251.08,
+    "tempo": 510895662.79
+   },
+   "supply_total": 788812786.8,
+   "volume": {
+    "base": 367430.64,
+    "ethereum": 9398631.26,
+    "solana": 940066.37,
+    "tempo": 17646390.67
+   },
+   "cumulative_volume": {
+    "base": 281498520.57,
+    "ethereum": 588330684.93,
+    "solana": 262865039.8,
+    "tempo": 1377207372.47
+   },
+   "cumulative_volume_total": 2509901617.77,
+   "transfers": {
+    "base": 2853,
+    "ethereum": 1967,
+    "solana": 1554,
+    "tempo": 6813
+   },
+   "transfers_total": 13187,
+   "active_wallets_1d": 461,
+   "active_wallets_7d": 1938,
+   "active_wallets_30d": 2700,
+   "velocity_7d": 0.334
+  },
+  {
+   "date": "2026-10-13",
+   "supply": {
+    "base": 84698627.58,
+    "ethereum": 123588174.23,
+    "solana": 79681222.14,
+    "tempo": 510906345.46
+   },
+   "supply_total": 798874369.41,
+   "volume": {
+    "base": 7178097.39,
+    "ethereum": 2523579.48,
+    "solana": 10638852.49,
+    "tempo": 75529.61
+   },
+   "cumulative_volume": {
+    "base": 288676617.96,
+    "ethereum": 590854264.41,
+    "solana": 273503892.29,
+    "tempo": 1377282902.08
+   },
+   "cumulative_volume_total": 2530317676.74,
+   "transfers": {
+    "base": 3055,
+    "ethereum": 1564,
+    "solana": 1538,
+    "tempo": 7289
+   },
+   "transfers_total": 13446,
+   "active_wallets_1d": 650,
+   "active_wallets_7d": 2303,
+   "active_wallets_30d": 3149,
+   "velocity_7d": 0.306
+  },
+  {
+   "date": "2026-10-14",
+   "supply": {
+    "base": 90604859.75,
+    "ethereum": 124781019.38,
+    "solana": 79858200.88,
+    "tempo": 513319113.96
+   },
+   "supply_total": 808563193.97,
+   "volume": {
+    "base": 14017263.99,
+    "ethereum": 1366413.85,
+    "solana": 22473043.66,
+    "tempo": 19496027.12
+   },
+   "cumulative_volume": {
+    "base": 302693881.95,
+    "ethereum": 592220678.26,
+    "solana": 295976935.96,
+    "tempo": 1396778929.2
+   },
+   "cumulative_volume_total": 2587670425.37,
+   "transfers": {
+    "base": 3009,
+    "ethereum": 1242,
+    "solana": 1532,
+    "tempo": 12915
+   },
+   "transfers_total": 18698,
+   "active_wallets_1d": 1038,
+   "active_wallets_7d": 2897,
+   "active_wallets_30d": 3973,
+   "velocity_7d": 0.326
+  },
+  {
+   "date": "2026-10-15",
+   "supply": {
+    "base": 90843809.74,
+    "ethereum": 124785212.06,
+    "solana": 80289297.64,
+    "tempo": 528776113.53
+   },
+   "supply_total": 824694432.97,
+   "volume": {
+    "base": 11635551.2,
+    "ethereum": 275432.62,
+    "solana": 3174691.57,
+    "tempo": 78358034.79
+   },
+   "cumulative_volume": {
+    "base": 314329433.15,
+    "ethereum": 592496110.88,
+    "solana": 299151627.52,
+    "tempo": 1475136963.99
+   },
+   "cumulative_volume_total": 2681114135.55,
+   "transfers": {
+    "base": 2980,
+    "ethereum": 1286,
+    "solana": 1482,
+    "tempo": 39074
+   },
+   "transfers_total": 44822,
+   "active_wallets_1d": 635,
+   "active_wallets_7d": 2950,
+   "active_wallets_30d": 4294,
+   "velocity_7d": 0.277
+  },
+  {
+   "date": "2026-10-16",
+   "supply": {
+    "base": 91546696.59,
+    "ethereum": 124790135.95,
+    "solana": 80221169.95,
+    "tempo": 529160863.84
+   },
+   "supply_total": 825718866.33,
+   "volume": {
+    "base": 5457239.67,
+    "ethereum": 82409.83,
+    "solana": 9250267.43,
+    "tempo": 59005125.11
+   },
+   "cumulative_volume": {
+    "base": 319786672.82,
+    "ethereum": 592578520.71,
+    "solana": 308401894.95,
+    "tempo": 1534142089.1
+   },
+   "cumulative_volume_total": 2754909177.59,
+   "transfers": {
+    "base": 2962,
+    "ethereum": 1097,
+    "solana": 1489,
+    "tempo": 20394
+   },
+   "transfers_total": 25942,
+   "active_wallets_1d": 606,
+   "active_wallets_7d": 2946,
+   "active_wallets_30d": 4554,
+   "velocity_7d": 0.356
+  },
+  {
+   "date": "2026-10-17",
+   "supply": {
+    "base": 91386405.7,
+    "ethereum": 124790135.95,
+    "solana": 80056813.2,
+    "tempo": 529282782.78
+   },
+   "supply_total": 825516137.63,
+   "volume": {
+    "base": 1592155.01,
+    "ethereum": 236972.4,
+    "solana": 4082649.58,
+    "tempo": 732886.73
+   },
+   "cumulative_volume": {
+    "base": 321378827.83,
+    "ethereum": 592815493.11,
+    "solana": 312484544.54,
+    "tempo": 1534874975.83
+   },
+   "cumulative_volume_total": 2761553841.3,
+   "transfers": {
+    "base": 1983,
+    "ethereum": 1058,
+    "solana": 1608,
+    "tempo": 26908
+   },
+   "transfers_total": 31557,
+   "active_wallets_1d": 389,
+   "active_wallets_7d": 2875,
+   "active_wallets_30d": 4727,
+   "velocity_7d": 0.34
+  },
+  {
+   "date": "2026-10-18",
+   "supply": {
+    "base": 91402336.59,
+    "ethereum": 124790135.95,
+    "solana": 79980248.34,
+    "tempo": 529212207.99
+   },
+   "supply_total": 825384928.87,
+   "volume": {
+    "base": 269895.27,
+    "ethereum": 221209.8,
+    "solana": 811116.67,
+    "tempo": 1003214.49
+   },
+   "cumulative_volume": {
+    "base": 321648723.1,
+    "ethereum": 593036702.9,
+    "solana": 313295661.2,
+    "tempo": 1535878190.32
+   },
+   "cumulative_volume_total": 2763859277.53,
+   "transfers": {
+    "base": 2324,
+    "ethereum": 1337,
+    "solana": 1651,
+    "tempo": 21756
+   },
+   "transfers_total": 27068,
+   "active_wallets_1d": 448,
+   "active_wallets_7d": 2943,
+   "active_wallets_30d": 4957,
+   "velocity_7d": 0.342
+  },
+  {
+   "date": "2026-10-19",
+   "supply": {
+    "base": 90050514.17,
+    "ethereum": 124803291.82,
+    "solana": 80084636.92,
+    "tempo": 529658550.83
+   },
+   "supply_total": 824596993.74,
+   "volume": {
+    "base": 13944046.85,
+    "ethereum": 887002.54,
+    "solana": 3786904.81,
+    "tempo": 3183748.38
+   },
+   "cumulative_volume": {
+    "base": 335592769.95,
+    "ethereum": 593923705.44,
+    "solana": 317082566.01,
+    "tempo": 1539061938.7
+   },
+   "cumulative_volume_total": 2785660980.11,
+   "transfers": {
+    "base": 2492,
+    "ethereum": 1059,
+    "solana": 4429,
+    "tempo": 9142
+   },
+   "transfers_total": 17122,
+   "active_wallets_1d": 2216,
+   "active_wallets_7d": 4544,
+   "active_wallets_30d": 6817,
+   "velocity_7d": 0.334
+  },
+  {
+   "date": "2026-10-20",
+   "supply": {
+    "base": 90325393.69,
+    "ethereum": 126898939.52,
+    "solana": 83698821.84,
+    "tempo": 529678074.63
+   },
+   "supply_total": 830601229.68,
+   "volume": {
+    "base": 8943243.71,
+    "ethereum": 2826430.09,
+    "solana": 9931633.73,
+    "tempo": 30341093.93
+   },
+   "cumulative_volume": {
+    "base": 344536013.66,
+    "ethereum": 596750135.53,
+    "solana": 327014199.74,
+    "tempo": 1569403032.63
+   },
+   "cumulative_volume_total": 2837703381.56,
+   "transfers": {
+    "base": 2587,
+    "ethereum": 988,
+    "solana": 3545,
+    "tempo": 11100
+   },
+   "transfers_total": 18220,
+   "active_wallets_1d": 916,
+   "active_wallets_7d": 4646,
+   "active_wallets_30d": 7320,
+   "velocity_7d": 0.37
+  },
+  {
+   "date": "2026-10-21",
+   "supply": {
+    "base": 89744853.81,
+    "ethereum": 129502660.49,
+    "solana": 83425497.55,
+    "tempo": 529882212.11
+   },
+   "supply_total": 832555223.96,
+   "volume": {
+    "base": 8980780.4,
+    "ethereum": 9611906.33,
+    "solana": 4784933.44,
+    "tempo": 46622820.44
+   },
+   "cumulative_volume": {
+    "base": 353516794.06,
+    "ethereum": 606362041.86,
+    "solana": 331799133.19,
+    "tempo": 1616025853.07
+   },
+   "cumulative_volume_total": 2907703822.17,
+   "transfers": {
+    "base": 2232,
+    "ethereum": 1255,
+    "solana": 3226,
+    "tempo": 12708
+   },
+   "transfers_total": 19421,
+   "active_wallets_1d": 882,
+   "active_wallets_7d": 4475,
+   "active_wallets_30d": 7757,
+   "velocity_7d": 0.384
+  },
+  {
+   "date": "2026-10-22",
+   "supply": {
+    "base": 89807233.9,
+    "ethereum": 134295299.58,
+    "solana": 82960558.22,
+    "tempo": 529760787.2
+   },
+   "supply_total": 836823878.9,
+   "volume": {
+    "base": 6094499.07,
+    "ethereum": 11684318.99,
+    "solana": 5524459.88,
+    "tempo": 87545812.95
+   },
+   "cumulative_volume": {
+    "base": 359611293.13,
+    "ethereum": 618046360.85,
+    "solana": 337323593.07,
+    "tempo": 1703571666.02
+   },
+   "cumulative_volume_total": 3018552913.06,
+   "transfers": {
+    "base": 2331,
+    "ethereum": 1356,
+    "solana": 2693,
+    "tempo": 17679
+   },
+   "transfers_total": 24059,
+   "active_wallets_1d": 867,
+   "active_wallets_7d": 4603,
+   "active_wallets_30d": 8149,
+   "velocity_7d": 0.403
+  },
+  {
+   "date": "2026-10-23",
+   "supply": {
+    "base": 91985294.38,
+    "ethereum": 134248822.68,
+    "solana": 81800320.73,
+    "tempo": 529824869.06
+   },
+   "supply_total": 837859306.85,
+   "volume": {
+    "base": 9633637.42,
+    "ethereum": 6080081.57,
+    "solana": 9425934.62,
+    "tempo": 19530458.09
+   },
+   "cumulative_volume": {
+    "base": 369244930.55,
+    "ethereum": 624126442.42,
+    "solana": 346749527.69,
+    "tempo": 1723102124.11
+   },
+   "cumulative_volume_total": 3063223024.76,
+   "transfers": {
+    "base": 2064,
+    "ethereum": 1101,
+    "solana": 2773,
+    "tempo": 11736
+   },
+   "transfers_total": 17674,
+   "active_wallets_1d": 980,
+   "active_wallets_7d": 4803,
+   "active_wallets_30d": 8604,
+   "velocity_7d": 0.368
+  },
+  {
+   "date": "2026-10-24",
+   "supply": {
+    "base": 91853172.57,
+    "ethereum": 134253851.46,
+    "solana": 81870115.01,
+    "tempo": 530043766.06
+   },
+   "supply_total": 838020905.1,
+   "volume": {
+    "base": 2704242.64,
+    "ethereum": 121020.52,
+    "solana": 692994.57,
+    "tempo": 51631208.87
+   },
+   "cumulative_volume": {
+    "base": 371949173.18,
+    "ethereum": 624247462.94,
+    "solana": 347442522.26,
+    "tempo": 1774733332.98
+   },
+   "cumulative_volume_total": 3118372491.36,
+   "transfers": {
+    "base": 1512,
+    "ethereum": 615,
+    "solana": 1190,
+    "tempo": 11068
+   },
+   "transfers_total": 14385,
+   "active_wallets_1d": 495,
+   "active_wallets_7d": 4847,
+   "active_wallets_30d": 8776,
+   "velocity_7d": 0.426
+  },
+  {
+   "date": "2026-10-25",
+   "supply": {
+    "base": 91848822.63,
+    "ethereum": 134453851.46,
+    "solana": 81821460.98,
+    "tempo": 530108716.18
+   },
+   "supply_total": 838232851.25,
+   "volume": {
+    "base": 263149.0,
+    "ethereum": 284740.44,
+    "solana": 1624647.53,
+    "tempo": 60263241.32
+   },
+   "cumulative_volume": {
+    "base": 372212322.19,
+    "ethereum": 624532203.38,
+    "solana": 349067169.79,
+    "tempo": 1834996574.3
+   },
+   "cumulative_volume_total": 3180808269.66,
+   "transfers": {
+    "base": 907,
+    "ethereum": 638,
+    "solana": 1034,
+    "tempo": 12479
+   },
+   "transfers_total": 15058,
+   "active_wallets_1d": 413,
+   "active_wallets_7d": 4801,
+   "active_wallets_30d": 8932,
+   "velocity_7d": 0.497
+  },
+  {
+   "date": "2026-10-26",
+   "supply": {
+    "base": 90476151.62,
+    "ethereum": 132437054.93,
+    "solana": 80933189.94,
+    "tempo": 530106027.35
+   },
+   "supply_total": 833952423.84,
+   "volume": {
+    "base": 14434036.01,
+    "ethereum": 38686608.29,
+    "solana": 15935696.53,
+    "tempo": 24648728.01
+   },
+   "cumulative_volume": {
+    "base": 386646358.2,
+    "ethereum": 663218811.67,
+    "solana": 365002866.32,
+    "tempo": 1859645302.31
+   },
+   "cumulative_volume_total": 3274513338.49,
+   "transfers": {
+    "base": 1473,
+    "ethereum": 671,
+    "solana": 2598,
+    "tempo": 8152
+   },
+   "transfers_total": 12894,
+   "active_wallets_1d": 979,
+   "active_wallets_7d": 3648,
+   "active_wallets_30d": 9337,
+   "velocity_7d": 0.586
+  },
+  {
+   "date": "2026-10-27",
+   "supply": {
+    "base": 89852745.63,
+    "ethereum": 127549668.82,
+    "solana": 80417948.82,
+    "tempo": 530653859.66
+   },
+   "supply_total": 828474222.93,
+   "volume": {
+    "base": 9758157.32,
+    "ethereum": 69008414.82,
+    "solana": 17525990.36,
+    "tempo": 41916455.69
+   },
+   "cumulative_volume": {
+    "base": 396404515.51,
+    "ethereum": 732227226.49,
+    "solana": 382528856.68,
+    "tempo": 1901561758.0
+   },
+   "cumulative_volume_total": 3412722356.68,
+   "transfers": {
+    "base": 1150,
+    "ethereum": 684,
+    "solana": 2765,
+    "tempo": 13404
+   },
+   "transfers_total": 18003,
+   "active_wallets_1d": 1071,
+   "active_wallets_7d": 3742,
+   "active_wallets_30d": 9773,
+   "velocity_7d": 0.694
+  },
+  {
+   "date": "2026-10-28",
+   "supply": {
+    "base": 90261543.97,
+    "ethereum": 123363438.48,
+    "solana": 81915058.73,
+    "tempo": 530814295.18
+   },
+   "supply_total": 826354336.36,
+   "volume": {
+    "base": 3534018.89,
+    "ethereum": 122751324.47,
+    "solana": 9302808.04,
+    "tempo": 7496384.95
+   },
+   "cumulative_volume": {
+    "base": 399938534.4,
+    "ethereum": 854978550.96,
+    "solana": 391831664.72,
+    "tempo": 1909058142.95
+   },
+   "cumulative_volume_total": 3555806893.04,
+   "transfers": {
+    "base": 1522,
+    "ethereum": 584,
+    "solana": 2464,
+    "tempo": 11022
+   },
+   "transfers_total": 15592,
+   "active_wallets_1d": 953,
+   "active_wallets_7d": 3780,
+   "active_wallets_30d": 10158,
+   "velocity_7d": 0.784
+  },
+  {
+   "date": "2026-10-29",
+   "supply": {
+    "base": 92107335.02,
+    "ethereum": 114649665.16,
+    "solana": 81069634.2,
+    "tempo": 595438367.94
+   },
+   "supply_total": 883265002.32,
+   "volume": {
+    "base": 9949420.75,
+    "ethereum": 156808942.81,
+    "solana": 41566375.79,
+    "tempo": 69656284.77
+   },
+   "cumulative_volume": {
+    "base": 409887955.16,
+    "ethereum": 1011787493.77,
+    "solana": 433398040.51,
+    "tempo": 1978714427.72
+   },
+   "cumulative_volume_total": 3833787917.16,
+   "transfers": {
+    "base": 1688,
+    "ethereum": 632,
+    "solana": 2698,
+    "tempo": 8481
+   },
+   "transfers_total": 13499,
+   "active_wallets_1d": 1042,
+   "active_wallets_7d": 3914,
+   "active_wallets_30d": 10568,
+   "velocity_7d": 0.923
+  },
+  {
+   "date": "2026-10-30",
+   "supply": {
+    "base": 92384225.33,
+    "ethereum": 120264926.03,
+    "solana": 80910954.05,
+    "tempo": 598191176.33
+   },
+   "supply_total": 891751281.74,
+   "volume": {
+    "base": 6562758.28,
+    "ethereum": 37792223.64,
+    "solana": 27172124.11,
+    "tempo": 285828526.73
+   },
+   "cumulative_volume": {
+    "base": 416450713.43,
+    "ethereum": 1049579717.41,
+    "solana": 460570164.63,
+    "tempo": 2264542954.45
+   },
+   "cumulative_volume_total": 4191143549.92,
+   "transfers": {
+    "base": 1477,
+    "ethereum": 547,
+    "solana": 2734,
+    "tempo": 11566
+   },
+   "transfers_total": 16324,
+   "active_wallets_1d": 1171,
+   "active_wallets_7d": 4100,
+   "active_wallets_30d": 10994,
+   "velocity_7d": 1.265
+  },
+  {
+   "date": "2026-10-31",
+   "supply": {
+    "base": 92259656.31,
+    "ethereum": 120266926.03,
+    "solana": 80661626.8,
+    "tempo": 599932381.86
+   },
+   "supply_total": 893120591.0,
+   "volume": {
+    "base": 2244257.81,
+    "ethereum": 119622.1,
+    "solana": 4056349.14,
+    "tempo": 32083226.07
+   },
+   "cumulative_volume": {
+    "base": 418694971.24,
+    "ethereum": 1049699339.51,
+    "solana": 464626513.76,
+    "tempo": 2296626180.52
+   },
+   "cumulative_volume_total": 4229647005.03,
+   "transfers": {
+    "base": 754,
+    "ethereum": 424,
+    "solana": 1529,
+    "tempo": 8196
+   },
+   "transfers_total": 10903,
+   "active_wallets_1d": 558,
+   "active_wallets_7d": 4152,
+   "active_wallets_30d": 11046,
+   "velocity_7d": 1.244
+  },
+  {
+   "date": "2026-11-01",
+   "supply": {
+    "base": 92218179.5,
+    "ethereum": 120266809.14,
+    "solana": 80618149.84,
+    "tempo": 599917001.58
+   },
+   "supply_total": 893020140.06,
+   "volume": {
+    "base": 771425.11,
+    "ethereum": 55446.65,
+    "solana": 850617.42,
+    "tempo": 2501763.77
+   },
+   "cumulative_volume": {
+    "base": 419466396.36,
+    "ethereum": 1049754786.15,
+    "solana": 465477131.18,
+    "tempo": 2299127944.28
+   },
+   "cumulative_volume_total": 4233826257.97,
+   "transfers": {
+    "base": 824,
+    "ethereum": 329,
+    "solana": 1431,
+    "tempo": 10587
+   },
+   "transfers_total": 13171,
+   "active_wallets_1d": 497,
+   "active_wallets_7d": 4152,
+   "active_wallets_30d": 11138,
+   "velocity_7d": 1.179
+  },
+  {
+   "date": "2026-11-02",
+   "supply": {
+    "base": 93151072.51,
+    "ethereum": 117180645.27,
+    "solana": 80619664.51,
+    "tempo": 589841352.93
+   },
+   "supply_total": 880792735.22,
+   "volume": {
+    "base": 8005936.47,
+    "ethereum": 69031715.97,
+    "solana": 11543783.79,
+    "tempo": 103598124.26
+   },
+   "cumulative_volume": {
+    "base": 427472332.83,
+    "ethereum": 1118786502.12,
+    "solana": 477020914.97,
+    "tempo": 2402726068.54
+   },
+   "cumulative_volume_total": 4426005818.47,
+   "transfers": {
+    "base": 1277,
+    "ethereum": 580,
+    "solana": 3123,
+    "tempo": 10371
+   },
+   "transfers_total": 15351,
+   "active_wallets_1d": 1146,
+   "active_wallets_7d": 4234,
+   "active_wallets_30d": 11510,
+   "velocity_7d": 1.307
+  },
+  {
+   "date": "2026-11-03",
+   "supply": {
+    "base": 90972711.75,
+    "ethereum": 112165944.03,
+    "solana": 79674730.0,
+    "tempo": 605516280.37
+   },
+   "supply_total": 888329666.15,
+   "volume": {
+    "base": 24534538.95,
+    "ethereum": 175769389.14,
+    "solana": 34593439.81,
+    "tempo": 33208028.0
+   },
+   "cumulative_volume": {
+    "base": 452006871.78,
+    "ethereum": 1294555891.26,
+    "solana": 511614354.79,
+    "tempo": 2435934096.54
+   },
+   "cumulative_volume_total": 4694111214.37,
+   "transfers": {
+    "base": 1266,
+    "ethereum": 593,
+    "solana": 3319,
+    "tempo": 10622
+   },
+   "transfers_total": 15800,
+   "active_wallets_1d": 1286,
+   "active_wallets_7d": 4386,
+   "active_wallets_30d": 12007,
+   "velocity_7d": 1.442
+  },
+  {
+   "date": "2026-11-04",
+   "supply": {
+    "base": 92544849.43,
+    "ethereum": 113202022.76,
+    "solana": 80985602.91,
+    "tempo": 628898418.77
+   },
+   "supply_total": 915630893.87,
+   "volume": {
+    "base": 7437382.98,
+    "ethereum": 32288496.17,
+    "solana": 9123690.46,
+    "tempo": 110836403.79
+   },
+   "cumulative_volume": {
+    "base": 459444254.76,
+    "ethereum": 1326844387.43,
+    "solana": 520738045.25,
+    "tempo": 2546770500.33
+   },
+   "cumulative_volume_total": 4853797187.77,
+   "transfers": {
+    "base": 2891,
+    "ethereum": 579,
+    "solana": 2698,
+    "tempo": 18212
+   },
+   "transfers_total": 24380,
+   "active_wallets_1d": 1184,
+   "active_wallets_7d": 4533,
+   "active_wallets_30d": 12428,
+   "velocity_7d": 1.418
+  },
+  {
+   "date": "2026-11-05",
+   "supply": {
+    "base": 94610268.63,
+    "ethereum": 113201498.08,
+    "solana": 80464627.47,
+    "tempo": 618461875.78
+   },
+   "supply_total": 906738269.96,
+   "volume": {
+    "base": 13442666.37,
+    "ethereum": 52976235.66,
+    "solana": 5876318.86,
+    "tempo": 104459758.35
+   },
+   "cumulative_volume": {
+    "base": 472886921.12,
+    "ethereum": 1379820623.09,
+    "solana": 526614364.11,
+    "tempo": 2651230258.67
+   },
+   "cumulative_volume_total": 5030552167.0,
+   "transfers": {
+    "base": 4118,
+    "ethereum": 524,
+    "solana": 2881,
+    "tempo": 20284
+   },
+   "transfers_total": 27807,
+   "active_wallets_1d": 1278,
+   "active_wallets_7d": 4683,
+   "active_wallets_30d": 12896,
+   "velocity_7d": 1.32
+  },
+  {
+   "date": "2026-11-06",
+   "supply": {
+    "base": 94979241.3,
+    "ethereum": 113081781.75,
+    "solana": 81077060.14,
+    "tempo": 620770308.24
+   },
+   "supply_total": 909908391.43,
+   "volume": {
+    "base": 8362310.66,
+    "ethereum": 22628577.02,
+    "solana": 5737284.7,
+    "tempo": 115820871.68
+   },
+   "cumulative_volume": {
+    "base": 481249231.78,
+    "ethereum": 1402449200.12,
+    "solana": 532351648.8,
+    "tempo": 2767051130.36
+   },
+   "cumulative_volume_total": 5183101211.06,
+   "transfers": {
+    "base": 3621,
+    "ethereum": 314,
+    "solana": 2599,
+    "tempo": 24634
+   },
+   "transfers_total": 31168,
+   "active_wallets_1d": 1226,
+   "active_wallets_7d": 4667,
+   "active_wallets_30d": 13124,
+   "velocity_7d": 1.09
+  },
+  {
+   "date": "2026-11-07",
+   "supply": {
+    "base": 94824636.79,
+    "ethereum": 112033028.05,
+    "solana": 82776630.98,
+    "tempo": 621593189.5
+   },
+   "supply_total": 911227485.32,
+   "volume": {
+    "base": 1202869.93,
+    "ethereum": 5323036.87,
+    "solana": 11402461.48,
+    "tempo": 5178539.75
+   },
+   "cumulative_volume": {
+    "base": 482452101.71,
+    "ethereum": 1407772236.99,
+    "solana": 543754110.28,
+    "tempo": 2772229670.11
+   },
+   "cumulative_volume_total": 5206208119.09,
+   "transfers": {
+    "base": 1144,
+    "ethereum": 358,
+    "solana": 1732,
+    "tempo": 16968
+   },
+   "transfers_total": 20202,
+   "active_wallets_1d": 658,
+   "active_wallets_7d": 4682,
+   "active_wallets_30d": 13130,
+   "velocity_7d": 1.072
+  },
+  {
+   "date": "2026-11-08",
+   "supply": {
+    "base": 94834218.22,
+    "ethereum": 114444359.55,
+    "solana": 82101931.35,
+    "tempo": 621516307.88
+   },
+   "supply_total": 912896817.0,
+   "volume": {
+    "base": 469528.3,
+    "ethereum": 2487051.41,
+    "solana": 4556409.27,
+    "tempo": 5299571.27
+   },
+   "cumulative_volume": {
+    "base": 482921630.0,
+    "ethereum": 1410259288.4,
+    "solana": 548310519.55,
+    "tempo": 2777529241.38
+   },
+   "cumulative_volume_total": 5219020679.33,
+   "transfers": {
+    "base": 1681,
+    "ethereum": 283,
+    "solana": 1764,
+    "tempo": 18746
+   },
+   "transfers_total": 22474,
+   "active_wallets_1d": 702,
+   "active_wallets_7d": 4792,
+   "active_wallets_30d": 13161,
+   "velocity_7d": 1.079
+  },
+  {
+   "date": "2026-11-09",
+   "supply": {
+    "base": 95325009.0,
+    "ethereum": 114958849.58,
+    "solana": 82442966.03,
+    "tempo": 627607068.69
+   },
+   "supply_total": 920333893.3,
+   "volume": {
+    "base": 6885418.06,
+    "ethereum": 15405981.12,
+    "solana": 16099769.21,
+    "tempo": 98825547.55
+   },
+   "cumulative_volume": {
+    "base": 489807048.06,
+    "ethereum": 1425665269.52,
+    "solana": 564410288.76,
+    "tempo": 2876354788.93
+   },
+   "cumulative_volume_total": 5356237395.28,
+   "transfers": {
+    "base": 4218,
+    "ethereum": 378,
+    "solana": 3143,
+    "tempo": 25490
+   },
+   "transfers_total": 33229,
+   "active_wallets_1d": 1372,
+   "active_wallets_7d": 4863,
+   "active_wallets_30d": 13435,
+   "velocity_7d": 1.011
+  },
+  {
+   "date": "2026-11-10",
+   "supply": {
+    "base": 95942566.6,
+    "ethereum": 115020810.34,
+    "solana": 88482725.75,
+    "tempo": 632725402.08
+   },
+   "supply_total": 932171504.77,
+   "volume": {
+    "base": 6729991.25,
+    "ethereum": 1203828.97,
+    "solana": 43385699.2,
+    "tempo": 290814920.39
+   },
+   "cumulative_volume": {
+    "base": 496537039.32,
+    "ethereum": 1426869098.49,
+    "solana": 607795987.96,
+    "tempo": 3167169709.32
+   },
+   "cumulative_volume_total": 5698371835.09,
+   "transfers": {
+    "base": 4499,
+    "ethereum": 345,
+    "solana": 4001,
+    "tempo": 43832
+   },
+   "transfers_total": 52677,
+   "active_wallets_1d": 2888,
+   "active_wallets_7d": 6337,
+   "active_wallets_30d": 15213,
+   "velocity_7d": 1.077
+  },
+  {
+   "date": "2026-11-11",
+   "supply": {
+    "base": 95889043.42,
+    "ethereum": 115941817.47,
+    "solana": 118600826.7,
+    "tempo": 623447349.4
+   },
+   "supply_total": 953879036.99,
+   "volume": {
+    "base": 2325149.75,
+    "ethereum": 1553523.41,
+    "solana": 40620132.31,
+    "tempo": 65471878.65
+   },
+   "cumulative_volume": {
+    "base": 498862189.07,
+    "ethereum": 1428422621.9,
+    "solana": 648416120.26,
+    "tempo": 3232641587.97
+   },
+   "cumulative_volume_total": 5808342519.21,
+   "transfers": {
+    "base": 3443,
+    "ethereum": 362,
+    "solana": 24427,
+    "tempo": 27146
+   },
+   "transfers_total": 55378,
+   "active_wallets_1d": 20897,
+   "active_wallets_7d": 25906,
+   "active_wallets_30d": 35035,
+   "velocity_7d": 1.001
+  },
+  {
+   "date": "2026-11-12",
+   "supply": {
+    "base": 96363554.62,
+    "ethereum": 119091407.85,
+    "solana": 118158863.26,
+    "tempo": 621024999.27
+   },
+   "supply_total": 954638825.0,
+   "volume": {
+    "base": 15532533.76,
+    "ethereum": 43150134.13,
+    "solana": 24026354.91,
+    "tempo": 158979549.15
+   },
+   "cumulative_volume": {
+    "base": 514394722.83,
+    "ethereum": 1471572756.04,
+    "solana": 672442475.18,
+    "tempo": 3391621137.13
+   },
+   "cumulative_volume_total": 6050031091.17,
+   "transfers": {
+    "base": 3529,
+    "ethereum": 500,
+    "solana": 11326,
+    "tempo": 39204
+   },
+   "transfers_total": 54559,
+   "active_wallets_1d": 6865,
+   "active_wallets_7d": 28374,
+   "active_wallets_30d": 37530,
+   "velocity_7d": 1.068
+  },
+  {
+   "date": "2026-11-13",
+   "supply": {
+    "base": 94967766.82,
+    "ethereum": 116078782.92,
+    "solana": 118252033.75,
+    "tempo": 628849067.99
+   },
+   "supply_total": 958147651.48,
+   "volume": {
+    "base": 17372736.03,
+    "ethereum": 47389847.35,
+    "solana": 66195870.81,
+    "tempo": 100453867.01
+   },
+   "cumulative_volume": {
+    "base": 531767458.86,
+    "ethereum": 1518962603.39,
+    "solana": 738638345.98,
+    "tempo": 3492075004.14
+   },
+   "cumulative_volume_total": 6281443412.38,
+   "transfers": {
+    "base": 4648,
+    "ethereum": 416,
+    "solana": 10909,
+    "tempo": 41084
+   },
+   "transfers_total": 57057,
+   "active_wallets_1d": 6799,
+   "active_wallets_7d": 30806,
+   "active_wallets_30d": 39830,
+   "velocity_7d": 1.146
+  },
+  {
+   "date": "2026-11-14",
+   "supply": {
+    "base": 94918200.91,
+    "ethereum": 121083556.65,
+    "solana": 117859851.51,
+    "tempo": 628251336.4
+   },
+   "supply_total": 962112945.47,
+   "volume": {
+    "base": 1342336.91,
+    "ethereum": 5790252.43,
+    "solana": 5742494.53,
+    "tempo": 13347054.52
+   },
+   "cumulative_volume": {
+    "base": 533109795.77,
+    "ethereum": 1524752855.81,
+    "solana": 744380840.51,
+    "tempo": 3505422058.66
+   },
+   "cumulative_volume_total": 6307665550.76,
+   "transfers": {
+    "base": 5556,
+    "ethereum": 389,
+    "solana": 7395,
+    "tempo": 27995
+   },
+   "transfers_total": 41335,
+   "active_wallets_1d": 5427,
+   "active_wallets_7d": 33153,
+   "active_wallets_30d": 42117,
+   "velocity_7d": 1.145
+  },
+  {
+   "date": "2026-11-15",
+   "supply": {
+    "base": 94871304.52,
+    "ethereum": 121090506.65,
+    "solana": 116757941.43,
+    "tempo": 627580036.65
+   },
+   "supply_total": 960299789.25,
+   "volume": {
+    "base": 1164330.6,
+    "ethereum": 72366.63,
+    "solana": 6748736.03,
+    "tempo": 186620597.61
+   },
+   "cumulative_volume": {
+    "base": 534274126.38,
+    "ethereum": 1524825222.45,
+    "solana": 751129576.55,
+    "tempo": 3692042656.27
+   },
+   "cumulative_volume_total": 6502271581.64,
+   "transfers": {
+    "base": 4901,
+    "ethereum": 236,
+    "solana": 6100,
+    "tempo": 79161
+   },
+   "transfers_total": 90398,
+   "active_wallets_1d": 24120,
+   "active_wallets_7d": 54620,
+   "active_wallets_30d": 63544,
+   "velocity_7d": 1.336
+  },
+  {
+   "date": "2026-11-16",
+   "supply": {
+    "base": 93850633.54,
+    "ethereum": 120757491.55,
+    "solana": 114347223.28,
+    "tempo": 632341932.14
+   },
+   "supply_total": 961297280.51,
+   "volume": {
+    "base": 14850639.98,
+    "ethereum": 17396737.87,
+    "solana": 31194052.01,
+    "tempo": 85933528.47
+   },
+   "cumulative_volume": {
+    "base": 549124766.36,
+    "ethereum": 1542221960.32,
+    "solana": 782323628.55,
+    "tempo": 3777976184.74
+   },
+   "cumulative_volume_total": 6651646539.97,
+   "transfers": {
+    "base": 4536,
+    "ethereum": 442,
+    "solana": 10789,
+    "tempo": 49800
+   },
+   "transfers_total": 65567,
+   "active_wallets_1d": 11539,
+   "active_wallets_7d": 61071,
+   "active_wallets_30d": 70227,
+   "velocity_7d": 1.348
+  },
+  {
+   "date": "2026-11-17",
+   "supply": {
+    "base": 93417842.81,
+    "ethereum": 120728730.58,
+    "solana": 115067846.91,
+    "tempo": 634133829.56
+   },
+   "supply_total": 963348249.86,
+   "volume": {
+    "base": 19541187.09,
+    "ethereum": 17306026.72,
+    "solana": 71268102.81,
+    "tempo": 237415519.33
+   },
+   "cumulative_volume": {
+    "base": 568665953.45,
+    "ethereum": 1559527987.04,
+    "solana": 853591731.36,
+    "tempo": 4015391704.07
+   },
+   "cumulative_volume_total": 6997177375.92,
+   "transfers": {
+    "base": 7525,
+    "ethereum": 440,
+    "solana": 11979,
+    "tempo": 46899
+   },
+   "transfers_total": 66843,
+   "active_wallets_1d": 9128,
+   "active_wallets_7d": 63240,
+   "active_wallets_30d": 73427,
+   "velocity_7d": 1.348
+  },
+  {
+   "date": "2026-11-18",
+   "supply": {
+    "base": 93946040.61,
+    "ethereum": 122687727.62,
+    "solana": 120499975.2,
+    "tempo": 639122229.93
+   },
+   "supply_total": 976255973.36,
+   "volume": {
+    "base": 10371907.48,
+    "ethereum": 21559700.16,
+    "solana": 68968109.63,
+    "tempo": 314386672.11
+   },
+   "cumulative_volume": {
+    "base": 579037860.93,
+    "ethereum": 1581087687.2,
+    "solana": 922559840.99,
+    "tempo": 4329778376.18
+   },
+   "cumulative_volume_total": 7412463765.31,
+   "transfers": {
+    "base": 5807,
+    "ethereum": 411,
+    "solana": 10156,
+    "tempo": 72992
+   },
+   "transfers_total": 89366,
+   "active_wallets_1d": 10739,
+   "active_wallets_7d": 54662,
+   "active_wallets_30d": 76855,
+   "velocity_7d": 1.643
+  },
+  {
+   "date": "2026-11-19",
+   "supply": {
+    "base": 94479887.36,
+    "ethereum": 120243423.78,
+    "solana": 125287975.7,
+    "tempo": 638358526.11
+   },
+   "supply_total": 978369812.95,
+   "volume": {
+    "base": 18928719.51,
+    "ethereum": 40533064.47,
+    "solana": 90056985.6,
+    "tempo": 143971286.02
+   },
+   "cumulative_volume": {
+    "base": 597966580.44,
+    "ethereum": 1621620751.67,
+    "solana": 1012616826.59,
+    "tempo": 4473749662.21
+   },
+   "cumulative_volume_total": 7705953820.91,
+   "transfers": {
+    "base": 5160,
+    "ethereum": 516,
+    "solana": 10243,
+    "tempo": 53237
+   },
+   "transfers_total": 69156,
+   "active_wallets_1d": 10178,
+   "active_wallets_7d": 55085,
+   "active_wallets_30d": 79385,
+   "velocity_7d": 1.693
+  },
+  {
+   "date": "2026-11-20",
+   "supply": {
+    "base": 93409107.63,
+    "ethereum": 124320030.06,
+    "solana": 125681250.82,
+    "tempo": 637040501.51
+   },
+   "supply_total": 980450890.02,
+   "volume": {
+    "base": 25407976.28,
+    "ethereum": 52646599.88,
+    "solana": 45109670.02,
+    "tempo": 142147887.19
+   },
+   "cumulative_volume": {
+    "base": 623374556.72,
+    "ethereum": 1674267351.55,
+    "solana": 1057726496.61,
+    "tempo": 4615897549.4
+   },
+   "cumulative_volume_total": 7971265954.28,
+   "transfers": {
+    "base": 6394,
+    "ethereum": 578,
+    "solana": 10554,
+    "tempo": 66627
+   },
+   "transfers_total": 84153,
+   "active_wallets_1d": 10815,
+   "active_wallets_7d": 55236,
+   "active_wallets_30d": 81472,
+   "velocity_7d": 1.724
+  },
+  {
+   "date": "2026-11-21",
+   "supply": {
+    "base": 93222210.47,
+    "ethereum": 124323484.46,
+    "solana": 125266274.13,
+    "tempo": 636804929.93
+   },
+   "supply_total": 979616898.99,
+   "volume": {
+    "base": 2260200.79,
+    "ethereum": 109499.26,
+    "solana": 4913818.1,
+    "tempo": 17833182.55
+   },
+   "cumulative_volume": {
+    "base": 625634757.51,
+    "ethereum": 1674376850.81,
+    "solana": 1062640314.71,
+    "tempo": 4633730731.95
+   },
+   "cumulative_volume_total": 7996382654.98,
+   "transfers": {
+    "base": 4257,
+    "ethereum": 403,
+    "solana": 7383,
+    "tempo": 56726
+   },
+   "transfers_total": 68769,
+   "active_wallets_1d": 8346,
+   "active_wallets_7d": 54119,
+   "active_wallets_30d": 82379,
+   "velocity_7d": 1.724
+  },
+  {
+   "date": "2026-11-22",
+   "supply": {
+    "base": 93165699.36,
+    "ethereum": 124264062.62,
+    "solana": 124789409.3,
+    "tempo": 636652175.02
+   },
+   "supply_total": 978871346.3,
+   "volume": {
+    "base": 729164.72,
+    "ethereum": 457164.2,
+    "solana": 2984162.31,
+    "tempo": 167705565.09
+   },
+   "cumulative_volume": {
+    "base": 626363922.23,
+    "ethereum": 1674834015.01,
+    "solana": 1065624477.02,
+    "tempo": 4801436297.04
+   },
+   "cumulative_volume_total": 8168258711.3,
+   "transfers": {
+    "base": 2718,
+    "ethereum": 365,
+    "solana": 5404,
+    "tempo": 56367
+   },
+   "transfers_total": 64854,
+   "active_wallets_1d": 5625,
+   "active_wallets_7d": 36683,
+   "active_wallets_30d": 83060,
+   "velocity_7d": 1.702
+  },
+  {
+   "date": "2026-11-23",
+   "supply": {
+    "base": 94377831.93,
+    "ethereum": 125354574.67,
+    "solana": 127249201.01,
+    "tempo": 634590664.09
+   },
+   "supply_total": 981572271.7,
+   "volume": {
+    "base": 4136460.86,
+    "ethereum": 55555470.89,
+    "solana": 15972341.7,
+    "tempo": 185958829.18
+   },
+   "cumulative_volume": {
+    "base": 630500383.09,
+    "ethereum": 1730389485.89,
+    "solana": 1081596818.72,
+    "tempo": 4987395126.21
+   },
+   "cumulative_volume_total": 8429881813.92,
+   "transfers": {
+    "base": 4374,
+    "ethereum": 287,
+    "solana": 10182,
+    "tempo": 56919
+   },
+   "transfers_total": 71762,
+   "active_wallets_1d": 9345,
+   "active_wallets_7d": 35261,
+   "active_wallets_30d": 85283,
+   "velocity_7d": 1.812
+  },
+  {
+   "date": "2026-11-24",
+   "supply": {
+    "base": 101792642.91,
+    "ethereum": 125072567.25,
+    "solana": 127948479.61,
+    "tempo": 648356608.76
+   },
+   "supply_total": 1003170298.53,
+   "volume": {
+    "base": 22804862.18,
+    "ethereum": 51571848.86,
+    "solana": 94519804.51,
+    "tempo": 191337600.1
+   },
+   "cumulative_volume": {
+    "base": 653305245.27,
+    "ethereum": 1781961334.75,
+    "solana": 1176116623.24,
+    "tempo": 5178732726.32
+   },
+   "cumulative_volume_total": 8790115929.57,
+   "transfers": {
+    "base": 4201,
+    "ethereum": 393,
+    "solana": 10544,
+    "tempo": 63226
+   },
+   "transfers_total": 78364,
+   "active_wallets_1d": 10448,
+   "active_wallets_7d": 35664,
+   "active_wallets_30d": 87774,
+   "velocity_7d": 1.787
+  },
+  {
+   "date": "2026-11-25",
+   "supply": {
+    "base": 102277405.18,
+    "ethereum": 123305019.14,
+    "solana": 131786824.73,
+    "tempo": 649133248.19
+   },
+   "supply_total": 1006502497.24,
+   "volume": {
+    "base": 10624542.49,
+    "ethereum": 72938527.8,
+    "solana": 51959072.56,
+    "tempo": 347046995.04
+   },
+   "cumulative_volume": {
+    "base": 663929787.76,
+    "ethereum": 1854899862.55,
+    "solana": 1228075695.79,
+    "tempo": 5525779721.36
+   },
+   "cumulative_volume_total": 9272685067.46,
+   "transfers": {
+    "base": 4755,
+    "ethereum": 469,
+    "solana": 9419,
+    "tempo": 79492
+   },
+   "transfers_total": 94135,
+   "active_wallets_1d": 9503,
+   "active_wallets_7d": 35540,
+   "active_wallets_30d": 89488,
+   "velocity_7d": 1.848
+  },
+  {
+   "date": "2026-11-26",
+   "supply": {
+    "base": 103044810.86,
+    "ethereum": 123938921.76,
+    "solana": 134267591.82,
+    "tempo": 647663219.99
+   },
+   "supply_total": 1008914544.43,
+   "volume": {
+    "base": 9347292.37,
+    "ethereum": 2728001.43,
+    "solana": 20469794.93,
+    "tempo": 106077236.1
+   },
+   "cumulative_volume": {
+    "base": 673277080.13,
+    "ethereum": 1857627863.98,
+    "solana": 1248545490.73,
+    "tempo": 5631856957.45
+   },
+   "cumulative_volume_total": 9411307392.29,
+   "transfers": {
+    "base": 2948,
+    "ethereum": 461,
+    "solana": 6891,
+    "tempo": 58221
+   },
+   "transfers_total": 68521,
+   "active_wallets_1d": 7728,
+   "active_wallets_7d": 34582,
+   "active_wallets_30d": 90669,
+   "velocity_7d": 1.69
+  },
+  {
+   "date": "2026-11-27",
+   "supply": {
+    "base": 101489367.28,
+    "ethereum": 123628377.26,
+    "solana": 136852521.31,
+    "tempo": 648553953.14
+   },
+   "supply_total": 1010524218.99,
+   "volume": {
+    "base": 31102462.8,
+    "ethereum": 101444884.65,
+    "solana": 32175573.03,
+    "tempo": 226865261.85
+   },
+   "cumulative_volume": {
+    "base": 704379542.93,
+    "ethereum": 1959072748.62,
+    "solana": 1280721063.76,
+    "tempo": 5858722219.3
+   },
+   "cumulative_volume_total": 9802895574.61,
+   "transfers": {
+    "base": 3352,
+    "ethereum": 564,
+    "solana": 11534,
+    "tempo": 69109
+   },
+   "transfers_total": 84559,
+   "active_wallets_1d": 10861,
+   "active_wallets_7d": 35204,
+   "active_wallets_30d": 92580,
+   "velocity_7d": 1.813
+  },
+  {
+   "date": "2026-11-28",
+   "supply": {
+    "base": 101407396.95,
+    "ethereum": 126557102.74,
+    "solana": 136129566.21,
+    "tempo": 645351942.66
+   },
+   "supply_total": 1009446008.56,
+   "volume": {
+    "base": 1017679.19,
+    "ethereum": 3174947.64,
+    "solana": 8288685.98,
+    "tempo": 27546852.59
+   },
+   "cumulative_volume": {
+    "base": 705397222.12,
+    "ethereum": 1962247696.26,
+    "solana": 1289009749.74,
+    "tempo": 5886269071.89
+   },
+   "cumulative_volume_total": 9842923740.0,
+   "transfers": {
+    "base": 1721,
+    "ethereum": 410,
+    "solana": 6579,
+    "tempo": 47621
+   },
+   "transfers_total": 56331,
+   "active_wallets_1d": 6761,
+   "active_wallets_7d": 33648,
+   "active_wallets_30d": 93362,
+   "velocity_7d": 1.829
+  },
+  {
+   "date": "2026-11-29",
+   "supply": {
+    "base": 101350348.89,
+    "ethereum": 126457282.46,
+    "solana": 135090797.96,
+    "tempo": 645456364.93
+   },
+   "supply_total": 1008354794.24,
+   "volume": {
+    "base": 929704.82,
+    "ethereum": 729799.11,
+    "solana": 5216795.54,
+    "tempo": 6661845.33
+   },
+   "cumulative_volume": {
+    "base": 706326926.94,
+    "ethereum": 1962977495.37,
+    "solana": 1294226545.28,
+    "tempo": 5892930917.21
+   },
+   "cumulative_volume_total": 9856461884.8,
+   "transfers": {
+    "base": 2577,
+    "ethereum": 330,
+    "solana": 5748,
+    "tempo": 42662
+   },
+   "transfers_total": 51317,
+   "active_wallets_1d": 5386,
+   "active_wallets_7d": 33206,
+   "active_wallets_30d": 93545,
+   "velocity_7d": 1.674
+  },
+  {
+   "date": "2026-11-30",
+   "supply": {
+    "base": 101978886.2,
+    "ethereum": 122997616.29,
+    "solana": 133486362.38,
+    "tempo": 646509554.15
+   },
+   "supply_total": 1004972419.02,
+   "volume": {
+    "base": 8463270.47,
+    "ethereum": 57789449.16,
+    "solana": 40821128.68,
+    "tempo": 193292015.96
+   },
+   "cumulative_volume": {
+    "base": 714790197.41,
+    "ethereum": 2020766944.53,
+    "solana": 1335047673.96,
+    "tempo": 6086222933.17
+   },
+   "cumulative_volume_total": 10156827749.07,
+   "transfers": {
+    "base": 3947,
+    "ethereum": 598,
+    "solana": 12493,
+    "tempo": 86580
+   },
+   "transfers_total": 103618,
+   "active_wallets_1d": 13761,
+   "active_wallets_7d": 36077,
+   "active_wallets_30d": 96188,
+   "velocity_7d": 1.718
+  },
+  {
+   "date": "2026-12-01",
+   "supply": {
+    "base": 99675105.8,
+    "ethereum": 126129515.06,
+    "solana": 142443148.69,
+    "tempo": 669436870.15
+   },
+   "supply_total": 1037684639.7,
+   "volume": {
+    "base": 37579476.76,
+    "ethereum": 40015756.65,
+    "solana": 58667787.1,
+    "tempo": 175571788.52
+   },
+   "cumulative_volume": {
+    "base": 752369674.17,
+    "ethereum": 2060782701.18,
+    "solana": 1393715461.05,
+    "tempo": 6261794721.69
+   },
+   "cumulative_volume_total": 10468662558.09,
+   "transfers": {
+    "base": 4147,
+    "ethereum": 345,
+    "solana": 15813,
+    "tempo": 92546
+   },
+   "transfers_total": 112851,
+   "active_wallets_1d": 16476,
+   "active_wallets_7d": 40928,
+   "active_wallets_30d": 101746,
+   "velocity_7d": 1.618
+  },
+  {
+   "date": "2026-12-02",
+   "supply": {
+    "base": 99675004.56,
+    "ethereum": 132563127.57,
+    "solana": 142530445.19,
+    "tempo": 679119715.74
+   },
+   "supply_total": 1053888293.06,
+   "volume": {
+    "base": 12695553.29,
+    "ethereum": 101314526.59,
+    "solana": 64883798.71,
+    "tempo": 183610205.71
+   },
+   "cumulative_volume": {
+    "base": 765065227.46,
+    "ethereum": 2162097227.77,
+    "solana": 1458599259.76,
+    "tempo": 6445404927.4
+   },
+   "cumulative_volume_total": 10831166642.39,
+   "transfers": {
+    "base": 3351,
+    "ethereum": 603,
+    "solana": 12971,
+    "tempo": 83276
+   },
+   "transfers_total": 100201,
+   "active_wallets_1d": 13395,
+   "active_wallets_7d": 42980,
+   "active_wallets_30d": 104287,
+   "velocity_7d": 1.479
+  },
+  {
+   "date": "2026-12-03",
+   "supply": {
+    "base": 151899099.73,
+    "ethereum": 274613251.92,
+    "solana": 146743405.56,
+    "tempo": 686134465.93
+   },
+   "supply_total": 1259390223.14,
+   "volume": {
+    "base": 268265361.23,
+    "ethereum": 901752490.28,
+    "solana": 78190368.21,
+    "tempo": 179314065.74
+   },
+   "cumulative_volume": {
+    "base": 1033330588.69,
+    "ethereum": 3063849718.05,
+    "solana": 1536789627.98,
+    "tempo": 6624718993.14
+   },
+   "cumulative_volume_total": 12258688927.86,
+   "transfers": {
+    "base": 7567,
+    "ethereum": 592,
+    "solana": 12723,
+    "tempo": 73515
+   },
+   "transfers_total": 94397,
+   "active_wallets_1d": 12051,
+   "active_wallets_7d": 45024,
+   "active_wallets_30d": 106431,
+   "velocity_7d": 2.261
+  },
+  {
+   "date": "2026-12-04",
+   "supply": {
+    "base": 299434702.31,
+    "ethereum": 269601153.59,
+    "solana": 205542348.96,
+    "tempo": 714450327.42
+   },
+   "supply_total": 1489028532.28,
+   "volume": {
+    "base": 831755195.93,
+    "ethereum": 1110601065.13,
+    "solana": 96859035.68,
+    "tempo": 604358587.36
+   },
+   "cumulative_volume": {
+    "base": 1865085784.62,
+    "ethereum": 4174450783.18,
+    "solana": 1633648663.66,
+    "tempo": 7229077580.51
+   },
+   "cumulative_volume_total": 14902262811.96,
+   "transfers": {
+    "base": 8149,
+    "ethereum": 545,
+    "solana": 12869,
+    "tempo": 81687
+   },
+   "transfers_total": 103250,
+   "active_wallets_1d": 12579,
+   "active_wallets_7d": 45502,
+   "active_wallets_30d": 108462,
+   "velocity_7d": 3.425
+  },
+  {
+   "date": "2026-12-05",
+   "supply": {
+    "base": 299263351.06,
+    "ethereum": 269659990.09,
+    "solana": 204001308.8,
+    "tempo": 712739394.29
+   },
+   "supply_total": 1485664044.24,
+   "volume": {
+    "base": 1595610.17,
+    "ethereum": 188325.31,
+    "solana": 11827107.35,
+    "tempo": 23165962.44
+   },
+   "cumulative_volume": {
+    "base": 1866681394.79,
+    "ethereum": 4174639108.48,
+    "solana": 1645475771.01,
+    "tempo": 7252243542.94
+   },
+   "cumulative_volume_total": 14939039817.23,
+   "transfers": {
+    "base": 2430,
+    "ethereum": 204,
+    "solana": 8698,
+    "tempo": 57289
+   },
+   "transfers_total": 68621,
+   "active_wallets_1d": 9158,
+   "active_wallets_7d": 46355,
+   "active_wallets_30d": 109229,
+   "velocity_7d": 3.43
+  },
+  {
+   "date": "2026-12-06",
+   "supply": {
+    "base": 299281467.85,
+    "ethereum": 269662094.53,
+    "solana": 203368432.06,
+    "tempo": 710678036.47
+   },
+   "supply_total": 1482990030.91,
+   "volume": {
+    "base": 785560.18,
+    "ethereum": 64456.15,
+    "solana": 4202579.93,
+    "tempo": 23015208.22
+   },
+   "cumulative_volume": {
+    "base": 1867466954.97,
+    "ethereum": 4174703564.64,
+    "solana": 1649678350.94,
+    "tempo": 7275258751.16
+   },
+   "cumulative_volume_total": 14967107621.7,
+   "transfers": {
+    "base": 3910,
+    "ethereum": 337,
+    "solana": 6374,
+    "tempo": 54294
+   },
+   "transfers_total": 64915,
+   "active_wallets_1d": 7790,
+   "active_wallets_7d": 47092,
+   "active_wallets_30d": 109813,
+   "velocity_7d": 3.446
+  },
+  {
+   "date": "2026-12-07",
+   "supply": {
+    "base": 301379118.61,
+    "ethereum": 271501785.82,
+    "solana": 210179629.0,
+    "tempo": 703778403.89
+   },
+   "supply_total": 1486838937.32,
+   "volume": {
+    "base": 24330867.38,
+    "ethereum": 21239537.98,
+    "solana": 30267749.08,
+    "tempo": 261850000.25
+   },
+   "cumulative_volume": {
+    "base": 1891797822.35,
+    "ethereum": 4195943102.61,
+    "solana": 1679946100.02,
+    "tempo": 7537108751.41
+   },
+   "cumulative_volume_total": 15304795776.4,
+   "transfers": {
+    "base": 5533,
+    "ethereum": 471,
+    "solana": 11609,
+    "tempo": 72061
+   },
+   "transfers_total": 89674,
+   "active_wallets_1d": 11337,
+   "active_wallets_7d": 45728,
+   "active_wallets_30d": 111939,
+   "velocity_7d": 3.462
+  },
+  {
+   "date": "2026-12-08",
+   "supply": {
+    "base": 299521550.7,
+    "ethereum": 275804144.53,
+    "solana": 213935398.95,
+    "tempo": 709603037.67
+   },
+   "supply_total": 1498864131.85,
+   "volume": {
+    "base": 16822808.62,
+    "ethereum": 4433108.23,
+    "solana": 22127466.16,
+    "tempo": 69951394.73
+   },
+   "cumulative_volume": {
+    "base": 1908620630.97,
+    "ethereum": 4200376210.84,
+    "solana": 1702073566.18,
+    "tempo": 7607060146.14
+   },
+   "cumulative_volume_total": 15418130554.13,
+   "transfers": {
+    "base": 5175,
+    "ethereum": 407,
+    "solana": 10828,
+    "tempo": 67766
+   },
+   "transfers_total": 84176,
+   "active_wallets_1d": 10935,
+   "active_wallets_7d": 42555,
+   "active_wallets_30d": 113651,
+   "velocity_7d": 3.302
+  },
+  {
+   "date": "2026-12-09",
+   "supply": {
+    "base": 299218121.2,
+    "ethereum": 275657593.86,
+    "solana": 212961550.72,
+    "tempo": 718460560.2
+   },
+   "supply_total": 1506297825.98,
+   "volume": {
+    "base": 54542368.93,
+    "ethereum": 13209893.7,
+    "solana": 55700541.65,
+    "tempo": 211465624.77
+   },
+   "cumulative_volume": {
+    "base": 1963162999.9,
+    "ethereum": 4213586104.54,
+    "solana": 1757774107.83,
+    "tempo": 7818525770.91
+   },
+   "cumulative_volume_total": 15753048983.17,
+   "transfers": {
+    "base": 5876,
+    "ethereum": 306,
+    "solana": 10781,
+    "tempo": 70920
+   },
+   "transfers_total": 87883,
+   "active_wallets_1d": 11796,
+   "active_wallets_7d": 41612,
+   "active_wallets_30d": 115150,
+   "velocity_7d": 3.268
+  },
+  {
+   "date": "2026-12-10",
+   "supply": {
+    "base": 302163526.18,
+    "ethereum": 268309593.39,
+    "solana": 211297129.02,
+    "tempo": 718643625.21
+   },
+   "supply_total": 1500413873.8,
+   "volume": {
+    "base": 31452016.91,
+    "ethereum": 93753958.6,
+    "solana": 96628928.46,
+    "tempo": 195597010.51
+   },
+   "cumulative_volume": {
+    "base": 1994615016.8,
+    "ethereum": 4307340063.13,
+    "solana": 1854403036.29,
+    "tempo": 8014122781.42
+   },
+   "cumulative_volume_total": 16170480897.65,
+   "transfers": {
+    "base": 4563,
+    "ethereum": 480,
+    "solana": 10387,
+    "tempo": 75409
+   },
+   "transfers_total": 90839,
+   "active_wallets_1d": 11817,
+   "active_wallets_7d": 40980,
+   "active_wallets_30d": 116079,
+   "velocity_7d": 2.607
+  }
+ ],
+ "definitions": {
+  "supply": "OUSD in circulation on each chain at the end of the UTC day.",
+  "volume": "Sum of OUSD transfers. Mints and burns are excluded.",
+  "transfers": "Number of OUSD transfers. Mints and burns are excluded.",
+  "active_wallets": "Distinct addresses that sent or received a transfer in the window (1, 7 or 30 days), counted across all chains.",
+  "velocity_7d": "Transfer volume over the last 7 days divided by supply at the end of the day."
+ }
+}
